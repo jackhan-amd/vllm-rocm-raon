@@ -1,0 +1,2873 @@
+{
+  "epoch": 1795911960.9364257,
+  "root": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129",
+  "baseline_sha256": "6abebdcf3be8e68422e45e12bf9b22522d5d990b48a01e2ed0939b4ca9b065c6",
+  "caveats": [
+    "One measurement per condition; no confidence interval from repeats.",
+    "Unseeded probabilistic generation: output lengths and AL can change.",
+    "Current servers are reused across client conditions; inspect actual prefix hits.",
+    "Raw client target label is stale; target identity comes from saved server argv."
+  ],
+  "profiles": [
+    {
+      "id": "nt_m16_n128_w3",
+      "valid": 15,
+      "meets_public_90pct": 7,
+      "rows": [
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 611.2493641489676,
+          "baseline_tps": 604.9688790020192,
+          "baseline_ratio": 1.0103815012059942,
+          "public_tps": 646.3,
+          "public_ratio": 0.9457672352606649,
+          "mean_request_al": 5.015936596912149,
+          "baseline_al": 5.12612350876494,
+          "output_tokens": 75372,
+          "baseline_output_tokens": 74184,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/gsm8k-c1/measurement/result.json",
+          "sha256": "a1a1d28ed967d27ac95b0bd0cd48ab82a4ae27824d202f9fc004270d99027643",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 18191.0,
+            "accepted_tokens": 57152.0,
+            "counter_weighted_acceptance_length": 4.141773404430762,
+            "output_tokens_per_reported_round": 4.143367599362322,
+            "client_wall_ms_per_reported_round_c1": 6.778522551317602,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17892.0,
+            "accepted_tokens": 56261.0,
+            "counter_weighted_acceptance_length": 4.144477978985021,
+            "output_tokens_per_reported_round": 4.146210596914822,
+            "client_wall_ms_per_reported_round_c1": 6.853593202603374,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 3757.722477474059,
+          "baseline_tps": 3908.0077827507994,
+          "baseline_ratio": 0.9615442666362971,
+          "public_tps": 2619.3,
+          "public_ratio": 1.434628518105623,
+          "mean_request_al": 5.014848309321972,
+          "baseline_al": 5.0051988699394085,
+          "output_tokens": 72641,
+          "baseline_output_tokens": 77198,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/gsm8k-c32/measurement/result.json",
+          "sha256": "5748a19723bc8299d76e8a52c4596c18227017eda44a5270c54cc028b8d5a89b",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 1984.0,
+            "hit_ratio": 0.2431968619759745
+          },
+          "speculative_counters": {
+            "draft_rounds": 17341.0,
+            "accepted_tokens": 55269.0,
+            "counter_weighted_acceptance_length": 4.187186436768353,
+            "output_tokens_per_reported_round": 4.188974107606251,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 18686.0,
+            "accepted_tokens": 58475.0,
+            "counter_weighted_acceptance_length": 4.129348175104356,
+            "output_tokens_per_reported_round": 4.131328267151878,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2225.422511495928,
+          "baseline_tps": 2477.8963055624386,
+          "baseline_ratio": 0.898109620850658,
+          "public_tps": 1836.3,
+          "public_ratio": 1.211905740617507,
+          "mean_request_al": 5.12947964054232,
+          "baseline_al": 5.0849947609427,
+          "output_tokens": 79704,
+          "baseline_output_tokens": 73604,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/gsm8k-c8/measurement/result.json",
+          "sha256": "e0597e9e22edf7ab0551d2da4160f69cb76c51201f536b0a0508d547a2e2b64f",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 19639.0,
+            "accepted_tokens": 60032.0,
+            "counter_weighted_acceptance_length": 4.056774784866846,
+            "output_tokens_per_reported_round": 4.058455114822547,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17291.0,
+            "accepted_tokens": 56280.0,
+            "counter_weighted_acceptance_length": 4.254872477011162,
+            "output_tokens_per_reported_round": 4.256780984327107,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 456.11782488684804,
+          "baseline_tps": 452.56205138643674,
+          "baseline_ratio": 1.0078569855548385,
+          "public_tps": 607.9,
+          "public_ratio": 0.7503171983662577,
+          "mean_request_al": 3.6047320412314243,
+          "baseline_al": 3.6132395919616225,
+          "output_tokens": 172565,
+          "baseline_output_tokens": 169100,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/humaneval-c1/measurement/result.json",
+          "sha256": "ce3ffdbfac596bb33cf6bbb0255f41e504d86cb2bd86518a85df28efcc13d9c4",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 55780.0,
+            "accepted_tokens": 116791.0,
+            "counter_weighted_acceptance_length": 3.0937791323054857,
+            "output_tokens_per_reported_round": 3.093671566869846,
+            "client_wall_ms_per_reported_round_c1": 6.782614925512529,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54595.0,
+            "accepted_tokens": 114502.0,
+            "counter_weighted_acceptance_length": 3.097298287388955,
+            "output_tokens_per_reported_round": 3.0973532374759594,
+            "client_wall_ms_per_reported_round_c1": 6.8440410060612225,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4051.476060321589,
+          "baseline_tps": 3930.9920413650525,
+          "baseline_ratio": 1.030649774328899,
+          "public_tps": 4596.4,
+          "public_ratio": 0.8814454921942366,
+          "mean_request_al": 3.5286263024485214,
+          "baseline_al": 3.5533463013094635,
+          "output_tokens": 178737,
+          "baseline_output_tokens": 167523,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/humaneval-c32/measurement/result.json",
+          "sha256": "38ede6cea3ff6560580e4aa9436b93765f29992c6ed4cd32f6b07a9f2e7a3874",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 12224.0,
+            "hit_ratio": 0.6653603309383845
+          },
+          "speculative_counters": {
+            "draft_rounds": 57893.0,
+            "accepted_tokens": 120819.0,
+            "counter_weighted_acceptance_length": 3.08693624445097,
+            "output_tokens_per_reported_round": 3.087368075587722,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54062.0,
+            "accepted_tokens": 113454.0,
+            "counter_weighted_acceptance_length": 3.0985905071954423,
+            "output_tokens_per_reported_round": 3.0987199881617404,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1946.3104498478433,
+          "baseline_tps": 1890.4591194358468,
+          "baseline_ratio": 1.0295437916841406,
+          "public_tps": 2269.6,
+          "public_ratio": 0.8575565958088841,
+          "mean_request_al": 3.5979800577577357,
+          "baseline_al": 3.5838918781776687,
+          "output_tokens": 172280,
+          "baseline_output_tokens": 173309,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/humaneval-c8/measurement/result.json",
+          "sha256": "d0bd8212fc24becdff5fe37cd4125f1ef1324279a280a10ea59c9cdb2967e0af",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 55372.0,
+            "accepted_tokens": 116899.0,
+            "counter_weighted_acceptance_length": 3.111157263598931,
+            "output_tokens_per_reported_round": 3.111319800621253,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 56082.0,
+            "accepted_tokens": 117231.0,
+            "counter_weighted_acceptance_length": 3.090349844870012,
+            "output_tokens_per_reported_round": 3.0902785207374914,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 604.7508443909912,
+          "baseline_tps": 585.891700567139,
+          "baseline_ratio": 1.0321887881422398,
+          "public_tps": 666.6,
+          "public_ratio": 0.9072169882853154,
+          "mean_request_al": 4.640568156320185,
+          "baseline_al": 4.6837297998581935,
+          "output_tokens": 166717,
+          "baseline_output_tokens": 177499,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/math500-c1/measurement/result.json",
+          "sha256": "8227e561502cafdc0e9590495d78e5e2c50bf6afaa217be00741cbbe36574cfd",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 40806.0,
+            "accepted_tokens": 125922.0,
+            "counter_weighted_acceptance_length": 4.085869725040435,
+            "output_tokens_per_reported_round": 4.08560015683968,
+            "client_wall_ms_per_reported_round_c1": 6.755840351002811,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 44153.0,
+            "accepted_tokens": 133370.0,
+            "counter_weighted_acceptance_length": 4.020632799583267,
+            "output_tokens_per_reported_round": 4.020089235159559,
+            "client_wall_ms_per_reported_round_c1": 6.8614886185759945,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 5272.569343477684,
+          "baseline_tps": 5153.729955644625,
+          "baseline_ratio": 1.0230589085683273,
+          "public_tps": 5166.9,
+          "public_ratio": 1.0204512073927663,
+          "mean_request_al": 4.6934276390180445,
+          "baseline_al": 4.664229128424874,
+          "output_tokens": 168360,
+          "baseline_output_tokens": 170424,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/math500-c32/measurement/result.json",
+          "sha256": "717f52b104baff7472a2381fd52b7ae73234fe439c81206291efcdf435e1c358",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 4096.0,
+            "hit_ratio": 0.4124874118831823
+          },
+          "speculative_counters": {
+            "draft_rounds": 41438.0,
+            "accepted_tokens": 126935.0,
+            "counter_weighted_acceptance_length": 4.063251122158405,
+            "output_tokens_per_reported_round": 4.06293740045369,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42091.0,
+            "accepted_tokens": 128342.0,
+            "counter_weighted_acceptance_length": 4.0491554013922215,
+            "output_tokens_per_reported_round": 4.048941578959873,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2568.698608278467,
+          "baseline_tps": 2448.6198473512027,
+          "baseline_ratio": 1.0490393643820046,
+          "public_tps": 2511.3,
+          "public_ratio": 1.022856133587571,
+          "mean_request_al": 4.621144241325443,
+          "baseline_al": 4.651885199419197,
+          "output_tokens": 167412,
+          "baseline_output_tokens": 168505,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/math500-c8/measurement/result.json",
+          "sha256": "571e8c4553e0130dfce849779d69f2c83d82404d3eb201a6cefaad4b8a5fac04",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 40829.0,
+            "accepted_tokens": 126577.0,
+            "counter_weighted_acceptance_length": 4.10017389600529,
+            "output_tokens_per_reported_round": 4.100320850375958,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42025.0,
+            "accepted_tokens": 126493.0,
+            "counter_weighted_acceptance_length": 4.009946460440214,
+            "output_tokens_per_reported_round": 4.009637120761451,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 523.3799267102808,
+          "baseline_tps": 520.0941833334408,
+          "baseline_ratio": 1.0063175930093673,
+          "public_tps": 604.1,
+          "public_ratio": 0.8663796171333897,
+          "mean_request_al": 4.142401069390134,
+          "baseline_al": 4.1411322882616,
+          "output_tokens": 127359,
+          "baseline_output_tokens": 127000,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/mbpp-c1/measurement/result.json",
+          "sha256": "40d5ce03bdce8c7ec72961e3581726cfd5f2ed00123046b2a95f5ef7cc4ff6e3",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 36157.0,
+            "accepted_tokens": 91180.0,
+            "counter_weighted_acceptance_length": 3.5217800149348673,
+            "output_tokens_per_reported_round": 3.5223884724949523,
+            "client_wall_ms_per_reported_round_c1": 6.730079417900155,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36108.0,
+            "accepted_tokens": 90856.0,
+            "counter_weighted_acceptance_length": 3.516229090506259,
+            "output_tokens_per_reported_round": 3.51722609947934,
+            "client_wall_ms_per_reported_round_c1": 6.762671477954963,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4251.326022136809,
+          "baseline_tps": 4052.6379818416567,
+          "baseline_ratio": 1.049026841574648,
+          "public_tps": 5017.9,
+          "public_ratio": 0.8472321134611709,
+          "mean_request_al": 4.123684207168504,
+          "baseline_al": 4.1590445890294045,
+          "output_tokens": 131869,
+          "baseline_output_tokens": 108092,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/mbpp-c32/measurement/result.json",
+          "sha256": "3e288c983d531e113397ab4c68dd4880ea450b7c8fa088e64a10dc1f8807eee6",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 37217.0,
+            "accepted_tokens": 94619.0,
+            "counter_weighted_acceptance_length": 3.54235967434237,
+            "output_tokens_per_reported_round": 3.5432463659080526,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 30295.0,
+            "accepted_tokens": 77747.0,
+            "counter_weighted_acceptance_length": 3.5663310777356,
+            "output_tokens_per_reported_round": 3.567981515101502,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2071.624580462907,
+          "baseline_tps": 2068.103062642756,
+          "baseline_ratio": 1.0017027767541,
+          "public_tps": 2197.2,
+          "public_ratio": 0.9428475243322898,
+          "mean_request_al": 4.199103082047679,
+          "baseline_al": 4.079288467148133,
+          "output_tokens": 114154,
+          "baseline_output_tokens": 127667,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/mbpp-c8/measurement/result.json",
+          "sha256": "1f29bf457e0de57266e60e699d7015a4c6cf06fe60fd6a7196a8599cfe4220c4",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 32277.0,
+            "accepted_tokens": 81832.0,
+            "counter_weighted_acceptance_length": 3.535303776683087,
+            "output_tokens_per_reported_round": 3.536697958298479,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36571.0,
+            "accepted_tokens": 91058.0,
+            "counter_weighted_acceptance_length": 3.489896365973039,
+            "output_tokens_per_reported_round": 3.4909354406496953,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 386.8574225630159,
+          "baseline_tps": 386.8829077411882,
+          "baseline_ratio": 0.9999341268955998,
+          "public_tps": 570.2,
+          "public_ratio": 0.6784591767152155,
+          "mean_request_al": 3.0391892005466743,
+          "baseline_al": 3.018027097221289,
+          "output_tokens": 82993,
+          "baseline_output_tokens": 75595,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/mt-bench-c1/measurement/result.json",
+          "sha256": "ce444bc05958a3e9801add7b09fe1101fc3d8cf59860895703d62091bab55f10",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 32319.0,
+            "accepted_tokens": 50620.0,
+            "counter_weighted_acceptance_length": 2.5662613323432035,
+            "output_tokens_per_reported_round": 2.5679321761193106,
+            "client_wall_ms_per_reported_round_c1": 6.637929186174566,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29171.0,
+            "accepted_tokens": 46377.0,
+            "counter_weighted_acceptance_length": 2.589832367762504,
+            "output_tokens_per_reported_round": 2.5914435569572523,
+            "client_wall_ms_per_reported_round_c1": 6.698263234443124,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 2861.2863895149108,
+          "baseline_tps": 2474.7686050872117,
+          "baseline_ratio": 1.1561834038273966,
+          "public_tps": 3935.4,
+          "public_ratio": 0.7270636757419603,
+          "mean_request_al": 3.118899244659871,
+          "baseline_al": 3.1262828182932587,
+          "output_tokens": 75702,
+          "baseline_output_tokens": 75373,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/mt-bench-c32/measurement/result.json",
+          "sha256": "334b96af76a8a89cca75efa84b08324e0e78373116df8ea9c52c92eedb34e455",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 1856.0,
+            "hit_ratio": 0.38220757825370677
+          },
+          "speculative_counters": {
+            "draft_rounds": 28868.0,
+            "accepted_tokens": 46786.0,
+            "counter_weighted_acceptance_length": 2.620687266177082,
+            "output_tokens_per_reported_round": 2.6223500069280865,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29348.0,
+            "accepted_tokens": 45987.0,
+            "counter_weighted_acceptance_length": 2.5669551587842445,
+            "output_tokens_per_reported_round": 2.5682499659261278,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1544.7615435786577,
+          "baseline_tps": 1420.6886171250956,
+          "baseline_ratio": 1.0873329489361547,
+          "public_tps": 2038.2,
+          "public_ratio": 0.7579047902947,
+          "mean_request_al": 3.0911885518309337,
+          "baseline_al": 3.085772116034379,
+          "output_tokens": 78281,
+          "baseline_output_tokens": 81808,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w3/on/mt-bench-c8/measurement/result.json",
+          "sha256": "a2988189ac35717b8fdfc31dc7f7962d920d5489b90df57b3001dae0e2f95b41",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 256.0,
+            "hit_ratio": 0.05271828665568369
+          },
+          "speculative_counters": {
+            "draft_rounds": 30893.0,
+            "accepted_tokens": 47346.0,
+            "counter_weighted_acceptance_length": 2.532580196160943,
+            "output_tokens_per_reported_round": 2.533939727446347,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 31640.0,
+            "accepted_tokens": 50127.0,
+            "counter_weighted_acceptance_length": 2.58429203539823,
+            "output_tokens_per_reported_round": 2.5855878634639695,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        }
+      ],
+      "on": {
+        "valid": 15,
+        "geomean_baseline_ratio": 1.0214115774195696,
+        "minimum_baseline_ratio": 0.898109620850658
+      },
+      "off": {
+        "valid": 0,
+        "geomean_baseline_ratio": null,
+        "minimum_baseline_ratio": null
+      }
+    },
+    {
+      "id": "nt_m16_n128_w1",
+      "valid": 15,
+      "meets_public_90pct": 7,
+      "rows": [
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 609.0843953913708,
+          "baseline_tps": 604.9688790020192,
+          "baseline_ratio": 1.0068028563653402,
+          "public_tps": 646.3,
+          "public_ratio": 0.9424174460643212,
+          "mean_request_al": 5.022243512583658,
+          "baseline_al": 5.12612350876494,
+          "output_tokens": 73423,
+          "baseline_output_tokens": 74184,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/gsm8k-c1/measurement/result.json",
+          "sha256": "9c9be1085bf54da3b3d3974d97691733ab71ae213299c7e1b1c5f2f266dbb265",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 17469.0,
+            "accepted_tokens": 55931.0,
+            "counter_weighted_acceptance_length": 4.201728776690137,
+            "output_tokens_per_reported_round": 4.203045394699181,
+            "client_wall_ms_per_reported_round_c1": 6.900596085700881,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17892.0,
+            "accepted_tokens": 56261.0,
+            "counter_weighted_acceptance_length": 4.144477978985021,
+            "output_tokens_per_reported_round": 4.146210596914822,
+            "client_wall_ms_per_reported_round_c1": 6.853593202603374,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 3831.260762821908,
+          "baseline_tps": 3908.0077827507994,
+          "baseline_ratio": 0.9803616000286289,
+          "public_tps": 2619.3,
+          "public_ratio": 1.4627040670491764,
+          "mean_request_al": 5.007888413443462,
+          "baseline_al": 5.0051988699394085,
+          "output_tokens": 78462,
+          "baseline_output_tokens": 77198,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/gsm8k-c32/measurement/result.json",
+          "sha256": "efa00711a4f685b007426d10e9f530d36fac5dc995d5741ab598a2a5602ac753",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 1984.0,
+            "hit_ratio": 0.2431968619759745
+          },
+          "speculative_counters": {
+            "draft_rounds": 19135.0,
+            "accepted_tokens": 59304.0,
+            "counter_weighted_acceptance_length": 4.099242226286909,
+            "output_tokens_per_reported_round": 4.100444212176639,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 18686.0,
+            "accepted_tokens": 58475.0,
+            "counter_weighted_acceptance_length": 4.129348175104356,
+            "output_tokens_per_reported_round": 4.131328267151878,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2153.4580102133423,
+          "baseline_tps": 2477.8963055624386,
+          "baseline_ratio": 0.8690670410134638,
+          "public_tps": 1836.3,
+          "public_ratio": 1.1727157927426577,
+          "mean_request_al": 5.120102506988112,
+          "baseline_al": 5.0849947609427,
+          "output_tokens": 78421,
+          "baseline_output_tokens": 73604,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/gsm8k-c8/measurement/result.json",
+          "sha256": "3f34a1c821d21314b800d0329b2e062d496f9f0dabbe58da33ea83dcf30f093b",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 19443.0,
+            "accepted_tokens": 58951.0,
+            "counter_weighted_acceptance_length": 4.031990947898986,
+            "output_tokens_per_reported_round": 4.033379622486242,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17291.0,
+            "accepted_tokens": 56280.0,
+            "counter_weighted_acceptance_length": 4.254872477011162,
+            "output_tokens_per_reported_round": 4.256780984327107,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 448.9224112205106,
+          "baseline_tps": 452.56205138643674,
+          "baseline_ratio": 0.9919576991602013,
+          "public_tps": 607.9,
+          "public_ratio": 0.7384806896208432,
+          "mean_request_al": 3.5967391898740733,
+          "baseline_al": 3.6132395919616225,
+          "output_tokens": 173235,
+          "baseline_output_tokens": 169100,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/humaneval-c1/measurement/result.json",
+          "sha256": "880758cc19ccf91f035e1d1e6be0c466b209369d7c1d350b158a646649105a42",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 55931.0,
+            "accepted_tokens": 117278.0,
+            "counter_weighted_acceptance_length": 3.0968335985410596,
+            "output_tokens_per_reported_round": 3.0972984570274087,
+            "client_wall_ms_per_reported_round_c1": 6.899407068153736,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54595.0,
+            "accepted_tokens": 114502.0,
+            "counter_weighted_acceptance_length": 3.097298287388955,
+            "output_tokens_per_reported_round": 3.0973532374759594,
+            "client_wall_ms_per_reported_round_c1": 6.8440410060612225,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 3872.0921930578984,
+          "baseline_tps": 3930.9920413650525,
+          "baseline_ratio": 0.9850165434863865,
+          "public_tps": 4596.4,
+          "public_ratio": 0.842418456413258,
+          "mean_request_al": 3.606415526813578,
+          "baseline_al": 3.5533463013094635,
+          "output_tokens": 169129,
+          "baseline_output_tokens": 167523,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/humaneval-c32/measurement/result.json",
+          "sha256": "8f5c88c7b85aa1f82bd298f3665cf1c55151f7fc431359fc96427c79ac93fb09",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 12224.0,
+            "hit_ratio": 0.6653603309383845
+          },
+          "speculative_counters": {
+            "draft_rounds": 54546.0,
+            "accepted_tokens": 114571.0,
+            "counter_weighted_acceptance_length": 3.100447328860045,
+            "output_tokens_per_reported_round": 3.1006673266600666,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54062.0,
+            "accepted_tokens": 113454.0,
+            "counter_weighted_acceptance_length": 3.0985905071954423,
+            "output_tokens_per_reported_round": 3.0987199881617404,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1889.5178877160388,
+          "baseline_tps": 1890.4591194358468,
+          "baseline_ratio": 0.9995021147454969,
+          "public_tps": 2269.6,
+          "public_ratio": 0.832533436603824,
+          "mean_request_al": 3.6001485034561034,
+          "baseline_al": 3.5838918781776687,
+          "output_tokens": 175658,
+          "baseline_output_tokens": 173309,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/humaneval-c8/measurement/result.json",
+          "sha256": "590a9500558771ca548831902a129b5af07738825da5141eba2052a4a2842dfc",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 56699.0,
+            "accepted_tokens": 118947.0,
+            "counter_weighted_acceptance_length": 3.0978676872607984,
+            "output_tokens_per_reported_round": 3.098079331205136,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 56082.0,
+            "accepted_tokens": 117231.0,
+            "counter_weighted_acceptance_length": 3.090349844870012,
+            "output_tokens_per_reported_round": 3.0902785207374914,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 601.0027434958075,
+          "baseline_tps": 585.891700567139,
+          "baseline_ratio": 1.025791529243444,
+          "public_tps": 666.6,
+          "public_ratio": 0.9015942746711784,
+          "mean_request_al": 4.663387660298967,
+          "baseline_al": 4.6837297998581935,
+          "output_tokens": 168954,
+          "baseline_output_tokens": 177499,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/math500-c1/measurement/result.json",
+          "sha256": "0953f118e4aef9e212471c99b69df74cc0ef2be23ff662f3dae25ddf69d475c3",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 40862.0,
+            "accepted_tokens": 128103.0,
+            "counter_weighted_acceptance_length": 4.135015417747541,
+            "output_tokens_per_reported_round": 4.13474621898096,
+            "client_wall_ms_per_reported_round_c1": 6.879745997382129,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 44153.0,
+            "accepted_tokens": 133370.0,
+            "counter_weighted_acceptance_length": 4.020632799583267,
+            "output_tokens_per_reported_round": 4.020089235159559,
+            "client_wall_ms_per_reported_round_c1": 6.8614886185759945,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 5096.059477721193,
+          "baseline_tps": 5153.729955644625,
+          "baseline_ratio": 0.9888099534861603,
+          "public_tps": 5166.9,
+          "public_ratio": 0.9862895503534408,
+          "mean_request_al": 4.69221961057421,
+          "baseline_al": 4.664229128424874,
+          "output_tokens": 172295,
+          "baseline_output_tokens": 170424,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/math500-c32/measurement/result.json",
+          "sha256": "e4f82b0da50b8016f5b3432a055eae5f3c432bbbfdeade3a6aab52e01e46c20f",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 4096.0,
+            "hit_ratio": 0.4124874118831823
+          },
+          "speculative_counters": {
+            "draft_rounds": 41909.0,
+            "accepted_tokens": 130392.0,
+            "counter_weighted_acceptance_length": 4.111312605884178,
+            "output_tokens_per_reported_round": 4.11116943854542,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42091.0,
+            "accepted_tokens": 128342.0,
+            "counter_weighted_acceptance_length": 4.0491554013922215,
+            "output_tokens_per_reported_round": 4.048941578959873,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2442.925710723221,
+          "baseline_tps": 2448.6198473512027,
+          "baseline_ratio": 0.9976745526121006,
+          "public_tps": 2511.3,
+          "public_ratio": 0.9727733487529251,
+          "mean_request_al": 4.677336904743264,
+          "baseline_al": 4.651885199419197,
+          "output_tokens": 171013,
+          "baseline_output_tokens": 168505,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/math500-c8/measurement/result.json",
+          "sha256": "706c88660dae59c6e18b292fb208a51bba00ba294b1ed2f7e54655a67b536ed3",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 42572.0,
+            "accepted_tokens": 128455.0,
+            "counter_weighted_acceptance_length": 4.01735882739829,
+            "output_tokens_per_reported_round": 4.017029972752043,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42025.0,
+            "accepted_tokens": 126493.0,
+            "counter_weighted_acceptance_length": 4.009946460440214,
+            "output_tokens_per_reported_round": 4.009637120761451,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 529.2464534066753,
+          "baseline_tps": 520.0941833334408,
+          "baseline_ratio": 1.0175973321112242,
+          "public_tps": 604.1,
+          "public_ratio": 0.8760908018650476,
+          "mean_request_al": 4.165163554568082,
+          "baseline_al": 4.1411322882616,
+          "output_tokens": 122043,
+          "baseline_output_tokens": 127000,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/mbpp-c1/measurement/result.json",
+          "sha256": "ca1903d902930af15749f1986b0af9d0e4569e14ed9ef29ba8fe799ab7aadb29",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 33749.0,
+            "accepted_tokens": 88271.0,
+            "counter_weighted_acceptance_length": 3.6155145337639634,
+            "output_tokens_per_reported_round": 3.616196035438087,
+            "client_wall_ms_per_reported_round_c1": 6.8327260620476675,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36108.0,
+            "accepted_tokens": 90856.0,
+            "counter_weighted_acceptance_length": 3.516229090506259,
+            "output_tokens_per_reported_round": 3.51722609947934,
+            "client_wall_ms_per_reported_round_c1": 6.762671477954963,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4031.3883940714077,
+          "baseline_tps": 4052.6379818416567,
+          "baseline_ratio": 0.9947566035097484,
+          "public_tps": 5017.9,
+          "public_ratio": 0.8034015014391295,
+          "mean_request_al": 4.123189915393296,
+          "baseline_al": 4.1590445890294045,
+          "output_tokens": 123918,
+          "baseline_output_tokens": 108092,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/mbpp-c32/measurement/result.json",
+          "sha256": "f468f3bc6ad66a2f0ad4351602d30a2d128c023e3a188d3c6f6c435516fa494f",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 34535.0,
+            "accepted_tokens": 89356.0,
+            "counter_weighted_acceptance_length": 3.587404082814536,
+            "output_tokens_per_reported_round": 3.5881858983639785,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 30295.0,
+            "accepted_tokens": 77747.0,
+            "counter_weighted_acceptance_length": 3.5663310777356,
+            "output_tokens_per_reported_round": 3.567981515101502,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2015.7715542459646,
+          "baseline_tps": 2068.103062642756,
+          "baseline_ratio": 0.9746958895124314,
+          "public_tps": 2197.2,
+          "public_ratio": 0.9174274322983638,
+          "mean_request_al": 4.146066671182565,
+          "baseline_al": 4.079288467148133,
+          "output_tokens": 113957,
+          "baseline_output_tokens": 127667,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/mbpp-c8/measurement/result.json",
+          "sha256": "976401a27abf964e5e227fa255b07bde606887c3a52b975eb805c6280f607ee0",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 31760.0,
+            "accepted_tokens": 82167.0,
+            "counter_weighted_acceptance_length": 3.5871221662468513,
+            "output_tokens_per_reported_round": 3.588066750629723,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36571.0,
+            "accepted_tokens": 91058.0,
+            "counter_weighted_acceptance_length": 3.489896365973039,
+            "output_tokens_per_reported_round": 3.4909354406496953,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 383.1956567308622,
+          "baseline_tps": 386.8829077411882,
+          "baseline_ratio": 0.9904693359759572,
+          "public_tps": 570.2,
+          "public_ratio": 0.6720372794297829,
+          "mean_request_al": 3.0389529922104326,
+          "baseline_al": 3.018027097221289,
+          "output_tokens": 82580,
+          "baseline_output_tokens": 75595,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/mt-bench-c1/measurement/result.json",
+          "sha256": "ca493ac2790969cfb625ed940dc6d547600a524781753d8cfdfac6fa78ddf9e8",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 31928.0,
+            "accepted_tokens": 50600.0,
+            "counter_weighted_acceptance_length": 2.5848158356301676,
+            "output_tokens_per_reported_round": 2.586444500125282,
+            "client_wall_ms_per_reported_round_c1": 6.749670709190406,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29171.0,
+            "accepted_tokens": 46377.0,
+            "counter_weighted_acceptance_length": 2.589832367762504,
+            "output_tokens_per_reported_round": 2.5914435569572523,
+            "client_wall_ms_per_reported_round_c1": 6.698263234443124,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 2767.516160995348,
+          "baseline_tps": 2474.7686050872117,
+          "baseline_ratio": 1.118292900316561,
+          "public_tps": 3935.4,
+          "public_ratio": 0.703236306600434,
+          "mean_request_al": 3.036896521199483,
+          "baseline_al": 3.1262828182932587,
+          "output_tokens": 76707,
+          "baseline_output_tokens": 75373,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/mt-bench-c32/measurement/result.json",
+          "sha256": "98234241ace05275353859a3f104eb11aaf9b10142631d6d5f7b3d20eee8137a",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 1856.0,
+            "hit_ratio": 0.38220757825370677
+          },
+          "speculative_counters": {
+            "draft_rounds": 29701.0,
+            "accepted_tokens": 46957.0,
+            "counter_weighted_acceptance_length": 2.5809905390390897,
+            "output_tokens_per_reported_round": 2.5826403151409045,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29348.0,
+            "accepted_tokens": 45987.0,
+            "counter_weighted_acceptance_length": 2.5669551587842445,
+            "output_tokens_per_reported_round": 2.5682499659261278,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1547.7422071305932,
+          "baseline_tps": 1420.6886171250956,
+          "baseline_ratio": 1.0894309903479082,
+          "public_tps": 2038.2,
+          "public_ratio": 0.7593671902318679,
+          "mean_request_al": 3.0457496002035573,
+          "baseline_al": 3.085772116034379,
+          "output_tokens": 73948,
+          "baseline_output_tokens": 81808,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n128_w1/on/mt-bench-c8/measurement/result.json",
+          "sha256": "b15cdc0991aace69a8cd083a2f0873c4e17fa935e25219ad8beed4b51960f8cb",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 256.0,
+            "hit_ratio": 0.05271828665568369
+          },
+          "speculative_counters": {
+            "draft_rounds": 28545.0,
+            "accepted_tokens": 45353.0,
+            "counter_weighted_acceptance_length": 2.588824662813102,
+            "output_tokens_per_reported_round": 2.590576283061832,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 31640.0,
+            "accepted_tokens": 50127.0,
+            "counter_weighted_acceptance_length": 2.58429203539823,
+            "output_tokens_per_reported_round": 2.5855878634639695,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        }
+      ],
+      "on": {
+        "valid": 15,
+        "geomean_baseline_ratio": 1.0006178194327566,
+        "minimum_baseline_ratio": 0.8690670410134638
+      },
+      "off": {
+        "valid": 0,
+        "geomean_baseline_ratio": null,
+        "minimum_baseline_ratio": null
+      }
+    },
+    {
+      "id": "nt_m16_n64_w2",
+      "valid": 15,
+      "meets_public_90pct": 7,
+      "rows": [
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 612.5048864796062,
+          "baseline_tps": 604.9688790020192,
+          "baseline_ratio": 1.012456851483036,
+          "public_tps": 646.3,
+          "public_ratio": 0.9477098661296708,
+          "mean_request_al": 5.025003743016095,
+          "baseline_al": 5.12612350876494,
+          "output_tokens": 73042,
+          "baseline_output_tokens": 74184,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/gsm8k-c1/measurement/result.json",
+          "sha256": "3c0e05aba549321d710ed1711227d49a28823c3d3552dc221976d48905bb6e29",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 17347.0,
+            "accepted_tokens": 55669.0,
+            "counter_weighted_acceptance_length": 4.209142791260737,
+            "output_tokens_per_reported_round": 4.210641609500202,
+            "client_wall_ms_per_reported_round_c1": 6.874462069520809,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17892.0,
+            "accepted_tokens": 56261.0,
+            "counter_weighted_acceptance_length": 4.144477978985021,
+            "output_tokens_per_reported_round": 4.146210596914822,
+            "client_wall_ms_per_reported_round_c1": 6.853593202603374,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 3820.8557744821323,
+          "baseline_tps": 3908.0077827507994,
+          "baseline_ratio": 0.9776991211088834,
+          "public_tps": 2619.3,
+          "public_ratio": 1.4587316361173337,
+          "mean_request_al": 5.0126121743861844,
+          "baseline_al": 5.0051988699394085,
+          "output_tokens": 73417,
+          "baseline_output_tokens": 77198,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/gsm8k-c32/measurement/result.json",
+          "sha256": "a1840ef9fd8e5d7bd2bceb6b7a32ec855f55b0fdb58943dabe0d4043ed7a9568",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 1984.0,
+            "hit_ratio": 0.2431968619759745
+          },
+          "speculative_counters": {
+            "draft_rounds": 17536.0,
+            "accepted_tokens": 55859.0,
+            "counter_weighted_acceptance_length": 4.185390054744525,
+            "output_tokens_per_reported_round": 4.186644616788321,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 18686.0,
+            "accepted_tokens": 58475.0,
+            "counter_weighted_acceptance_length": 4.129348175104356,
+            "output_tokens_per_reported_round": 4.131328267151878,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2265.519647657842,
+          "baseline_tps": 2477.8963055624386,
+          "baseline_ratio": 0.9142915474598964,
+          "public_tps": 1836.3,
+          "public_ratio": 1.233741571452291,
+          "mean_request_al": 5.09718224010289,
+          "baseline_al": 5.0849947609427,
+          "output_tokens": 69965,
+          "baseline_output_tokens": 73604,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/gsm8k-c8/measurement/result.json",
+          "sha256": "1ea51eabf545cc6bb007ab93e323ca002536a9fb89f059504f1ae635add3962e",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 16929.0,
+            "accepted_tokens": 53003.0,
+            "counter_weighted_acceptance_length": 4.130899639671569,
+            "output_tokens_per_reported_round": 4.132848957410361,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17291.0,
+            "accepted_tokens": 56280.0,
+            "counter_weighted_acceptance_length": 4.254872477011162,
+            "output_tokens_per_reported_round": 4.256780984327107,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 448.498569502778,
+          "baseline_tps": 452.56205138643674,
+          "baseline_ratio": 0.9910211608083133,
+          "public_tps": 607.9,
+          "public_ratio": 0.7377834668576707,
+          "mean_request_al": 3.5982027177890616,
+          "baseline_al": 3.6132395919616225,
+          "output_tokens": 169146,
+          "baseline_output_tokens": 169100,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/humaneval-c1/measurement/result.json",
+          "sha256": "f7a7b4b30c77bd210e414f187c06a8f3adcb812e073e02c6a65d94b914643017",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 54814.0,
+            "accepted_tokens": 114325.0,
+            "counter_weighted_acceptance_length": 3.085689787280622,
+            "output_tokens_per_reported_round": 3.085817491881636,
+            "client_wall_ms_per_reported_round_c1": 6.880328504286394,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54595.0,
+            "accepted_tokens": 114502.0,
+            "counter_weighted_acceptance_length": 3.097298287388955,
+            "output_tokens_per_reported_round": 3.0973532374759594,
+            "client_wall_ms_per_reported_round_c1": 6.8440410060612225,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 3931.2941464042037,
+          "baseline_tps": 3930.9920413650525,
+          "baseline_ratio": 1.0000768521116228,
+          "public_tps": 4596.4,
+          "public_ratio": 0.8552985263258646,
+          "mean_request_al": 3.5469339325731593,
+          "baseline_al": 3.5533463013094635,
+          "output_tokens": 171944,
+          "baseline_output_tokens": 167523,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/humaneval-c32/measurement/result.json",
+          "sha256": "15d1dab88b07ffb96cdbedcef37056b210b947c843c68a27e9379c4a3c2e24a9",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 12224.0,
+            "hit_ratio": 0.6653603309383845
+          },
+          "speculative_counters": {
+            "draft_rounds": 55550.0,
+            "accepted_tokens": 116409.0,
+            "counter_weighted_acceptance_length": 3.0955715571557154,
+            "output_tokens_per_reported_round": 3.0953015301530153,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54062.0,
+            "accepted_tokens": 113454.0,
+            "counter_weighted_acceptance_length": 3.0985905071954423,
+            "output_tokens_per_reported_round": 3.0987199881617404,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1911.5991956749172,
+          "baseline_tps": 1890.4591194358468,
+          "baseline_ratio": 1.0111825090644537,
+          "public_tps": 2269.6,
+          "public_ratio": 0.8422625994337845,
+          "mean_request_al": 3.5596526584873605,
+          "baseline_al": 3.5838918781776687,
+          "output_tokens": 173272,
+          "baseline_output_tokens": 173309,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/humaneval-c8/measurement/result.json",
+          "sha256": "72d2e98b0349ff1114faad875b31da791dfa9edb14581c18f6d3a9c596cd957d",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 55736.0,
+            "accepted_tokens": 117532.0,
+            "counter_weighted_acceptance_length": 3.1087268551743934,
+            "output_tokens_per_reported_round": 3.108798622075499,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 56082.0,
+            "accepted_tokens": 117231.0,
+            "counter_weighted_acceptance_length": 3.090349844870012,
+            "output_tokens_per_reported_round": 3.0902785207374914,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 600.4667748048414,
+          "baseline_tps": 585.891700567139,
+          "baseline_ratio": 1.0248767378401058,
+          "public_tps": 666.6,
+          "public_ratio": 0.9007902412313852,
+          "mean_request_al": 4.651519311074087,
+          "baseline_al": 4.6837297998581935,
+          "output_tokens": 165109,
+          "baseline_output_tokens": 177499,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/math500-c1/measurement/result.json",
+          "sha256": "3a0dd7441d2d1e8458ddbcf37a84f96ebfab80c36b439a453bf6b8cba392d6cc",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 40090.0,
+            "accepted_tokens": 125040.0,
+            "counter_weighted_acceptance_length": 4.1189822898478425,
+            "output_tokens_per_reported_round": 4.118458468445996,
+            "client_wall_ms_per_reported_round_c1": 6.858761618883147,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 44153.0,
+            "accepted_tokens": 133370.0,
+            "counter_weighted_acceptance_length": 4.020632799583267,
+            "output_tokens_per_reported_round": 4.020089235159559,
+            "client_wall_ms_per_reported_round_c1": 6.8614886185759945,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 5158.798188107163,
+          "baseline_tps": 5153.729955644625,
+          "baseline_ratio": 1.0009834105601492,
+          "public_tps": 5166.9,
+          "public_ratio": 0.9984319781894682,
+          "mean_request_al": 4.693367570376387,
+          "baseline_al": 4.664229128424874,
+          "output_tokens": 169569,
+          "baseline_output_tokens": 170424,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/math500-c32/measurement/result.json",
+          "sha256": "49f56096056417494839ba54371e9d54f6f5b62b12b10f4f6d3924a1cdb06d92",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 4096.0,
+            "hit_ratio": 0.4124874118831823
+          },
+          "speculative_counters": {
+            "draft_rounds": 41777.0,
+            "accepted_tokens": 127810.0,
+            "counter_weighted_acceptance_length": 4.059338870670464,
+            "output_tokens_per_reported_round": 4.058908011585322,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42091.0,
+            "accepted_tokens": 128342.0,
+            "counter_weighted_acceptance_length": 4.0491554013922215,
+            "output_tokens_per_reported_round": 4.048941578959873,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2458.0195206680646,
+          "baseline_tps": 2448.6198473512027,
+          "baseline_ratio": 1.0038387638354846,
+          "public_tps": 2511.3,
+          "public_ratio": 0.9787837059164832,
+          "mean_request_al": 4.65647985837403,
+          "baseline_al": 4.651885199419197,
+          "output_tokens": 169540,
+          "baseline_output_tokens": 168505,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/math500-c8/measurement/result.json",
+          "sha256": "35f363499db3e70c907f6baee1fb39b8b732424c283e13c7f4fc39e8ac7e18ff",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 41745.0,
+            "accepted_tokens": 127804.0,
+            "counter_weighted_acceptance_length": 4.061540304228052,
+            "output_tokens_per_reported_round": 4.061324709546054,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42025.0,
+            "accepted_tokens": 126493.0,
+            "counter_weighted_acceptance_length": 4.009946460440214,
+            "output_tokens_per_reported_round": 4.009637120761451,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 524.1866124957036,
+          "baseline_tps": 520.0941833334408,
+          "baseline_ratio": 1.007868630900721,
+          "public_tps": 604.1,
+          "public_ratio": 0.8677149685411415,
+          "mean_request_al": 4.148464304491237,
+          "baseline_al": 4.1411322882616,
+          "output_tokens": 122693,
+          "baseline_output_tokens": 127000,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/mbpp-c1/measurement/result.json",
+          "sha256": "1bd0556f92f1d0a9cd9b843292fa0fa008aff1418324cdc4e5118eb910336ce7",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 34293.0,
+            "accepted_tokens": 88357.0,
+            "counter_weighted_acceptance_length": 3.5765316536902576,
+            "output_tokens_per_reported_round": 3.577785553903129,
+            "client_wall_ms_per_reported_round_c1": 6.825404290408989,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36108.0,
+            "accepted_tokens": 90856.0,
+            "counter_weighted_acceptance_length": 3.516229090506259,
+            "output_tokens_per_reported_round": 3.51722609947934,
+            "client_wall_ms_per_reported_round_c1": 6.762671477954963,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4215.204131090928,
+          "baseline_tps": 4052.6379818416567,
+          "baseline_ratio": 1.0401136617624542,
+          "public_tps": 5017.9,
+          "public_ratio": 0.8400335062657542,
+          "mean_request_al": 4.16384220214281,
+          "baseline_al": 4.1590445890294045,
+          "output_tokens": 121457,
+          "baseline_output_tokens": 108092,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/mbpp-c32/measurement/result.json",
+          "sha256": "5d1a0fc874208c43a639ac9154ff47b87fb9d765c71fdbc7058e31ed88622bea",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 34151.0,
+            "accepted_tokens": 87267.0,
+            "counter_weighted_acceptance_length": 3.5553278088489355,
+            "output_tokens_per_reported_round": 3.5564697959064158,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 30295.0,
+            "accepted_tokens": 77747.0,
+            "counter_weighted_acceptance_length": 3.5663310777356,
+            "output_tokens_per_reported_round": 3.567981515101502,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2035.7760766945771,
+          "baseline_tps": 2068.103062642756,
+          "baseline_ratio": 0.9843687742008035,
+          "public_tps": 2197.2,
+          "public_ratio": 0.9265319846598294,
+          "mean_request_al": 4.1468401223545746,
+          "baseline_al": 4.079288467148133,
+          "output_tokens": 118142,
+          "baseline_output_tokens": 127667,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/mbpp-c8/measurement/result.json",
+          "sha256": "c2f9d5bde94252dacae6cd7932458d83a894788af6f1a41b8ce55bdfa1de38f2",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 32895.0,
+            "accepted_tokens": 85214.0,
+            "counter_weighted_acceptance_length": 3.590484876120991,
+            "output_tokens_per_reported_round": 3.591488068095455,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36571.0,
+            "accepted_tokens": 91058.0,
+            "counter_weighted_acceptance_length": 3.489896365973039,
+            "output_tokens_per_reported_round": 3.4909354406496953,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 381.09384229776305,
+          "baseline_tps": 386.8829077411882,
+          "baseline_ratio": 0.9850366471932696,
+          "public_tps": 570.2,
+          "public_ratio": 0.6683511790560558,
+          "mean_request_al": 3.032431086845035,
+          "baseline_al": 3.018027097221289,
+          "output_tokens": 82357,
+          "baseline_output_tokens": 75595,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/mt-bench-c1/measurement/result.json",
+          "sha256": "3a4fb1bc61676a7a2f290b07ffe9822ed9063ca7bf30a061addda90e283bbb63",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 32059.0,
+            "accepted_tokens": 50246.0,
+            "counter_weighted_acceptance_length": 2.5672977946910382,
+            "output_tokens_per_reported_round": 2.56891980411117,
+            "client_wall_ms_per_reported_round_c1": 6.740911342524332,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29171.0,
+            "accepted_tokens": 46377.0,
+            "counter_weighted_acceptance_length": 2.589832367762504,
+            "output_tokens_per_reported_round": 2.5914435569572523,
+            "client_wall_ms_per_reported_round_c1": 6.698263234443124,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 2652.7670622681003,
+          "baseline_tps": 2474.7686050872117,
+          "baseline_ratio": 1.071925293061739,
+          "public_tps": 3935.4,
+          "public_ratio": 0.6740781273232963,
+          "mean_request_al": 3.09697329301735,
+          "baseline_al": 3.1262828182932587,
+          "output_tokens": 80295,
+          "baseline_output_tokens": 75373,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/mt-bench-c32/measurement/result.json",
+          "sha256": "1078255579fde3093bf80bd0db0ff6b5fcc00110cf6858780a36b6f88206f1b8",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 1856.0,
+            "hit_ratio": 0.38220757825370677
+          },
+          "speculative_counters": {
+            "draft_rounds": 30834.0,
+            "accepted_tokens": 49423.0,
+            "counter_weighted_acceptance_length": 2.602873451384835,
+            "output_tokens_per_reported_round": 2.604105857170656,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29348.0,
+            "accepted_tokens": 45987.0,
+            "counter_weighted_acceptance_length": 2.5669551587842445,
+            "output_tokens_per_reported_round": 2.5682499659261278,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1533.7989385608796,
+          "baseline_tps": 1420.6886171250956,
+          "baseline_ratio": 1.0796165465622396,
+          "public_tps": 2038.2,
+          "public_ratio": 0.7525262185069569,
+          "mean_request_al": 3.1183264196333136,
+          "baseline_al": 3.085772116034379,
+          "output_tokens": 83214,
+          "baseline_output_tokens": 81808,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m16_n64_w2/on/mt-bench-c8/measurement/result.json",
+          "sha256": "cd73da94f7feb1bccc9a0beb3b729a87e0b857e3441d4382b4cb3df1d02385c0",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 256.0,
+            "hit_ratio": 0.05271828665568369
+          },
+          "speculative_counters": {
+            "draft_rounds": 32267.0,
+            "accepted_tokens": 50900.0,
+            "counter_weighted_acceptance_length": 2.577463042737162,
+            "output_tokens_per_reported_round": 2.578919639259925,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 31640.0,
+            "accepted_tokens": 50127.0,
+            "counter_weighted_acceptance_length": 2.58429203539823,
+            "output_tokens_per_reported_round": 2.5855878634639695,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        }
+      ],
+      "on": {
+        "valid": 15,
+        "geomean_baseline_ratio": 1.0062987162534531,
+        "minimum_baseline_ratio": 0.9142915474598964
+      },
+      "off": {
+        "valid": 0,
+        "geomean_baseline_ratio": null,
+        "minimum_baseline_ratio": null
+      }
+    },
+    {
+      "id": "nt_m32_n64_kw2",
+      "valid": 15,
+      "meets_public_90pct": 7,
+      "rows": [
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 614.2097588536221,
+          "baseline_tps": 604.9688790020192,
+          "baseline_ratio": 1.0152749673121153,
+          "public_tps": 646.3,
+          "public_ratio": 0.9503477624224388,
+          "mean_request_al": 5.017308398990726,
+          "baseline_al": 5.12612350876494,
+          "output_tokens": 75328,
+          "baseline_output_tokens": 74184,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/gsm8k-c1/measurement/result.json",
+          "sha256": "fd573d681c101d4ba33f1eb44d19ad6921226e4448e881955c1e7380d4269945",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 18094.0,
+            "accepted_tokens": 57204.0,
+            "counter_weighted_acceptance_length": 4.161489996683984,
+            "output_tokens_per_reported_round": 4.163148004863491,
+            "client_wall_ms_per_reported_round_c1": 6.77805577793766,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17892.0,
+            "accepted_tokens": 56261.0,
+            "counter_weighted_acceptance_length": 4.144477978985021,
+            "output_tokens_per_reported_round": 4.146210596914822,
+            "client_wall_ms_per_reported_round_c1": 6.853593202603374,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4081.277394340525,
+          "baseline_tps": 3908.0077827507994,
+          "baseline_ratio": 1.0443370692234812,
+          "public_tps": 2619.3,
+          "public_ratio": 1.5581557646472435,
+          "mean_request_al": 4.972782138929021,
+          "baseline_al": 5.0051988699394085,
+          "output_tokens": 82514,
+          "baseline_output_tokens": 77198,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/gsm8k-c32/measurement/result.json",
+          "sha256": "ac8be80f4ccf7cdc0ac103d7de583b6cf4809cfa0aa42d536d1077ae8d60844e",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 1984.0,
+            "hit_ratio": 0.2431968619759745
+          },
+          "speculative_counters": {
+            "draft_rounds": 20431.0,
+            "accepted_tokens": 62054.0,
+            "counter_weighted_acceptance_length": 4.037247320248642,
+            "output_tokens_per_reported_round": 4.038666731926973,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 18686.0,
+            "accepted_tokens": 58475.0,
+            "counter_weighted_acceptance_length": 4.129348175104356,
+            "output_tokens_per_reported_round": 4.131328267151878,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2330.1640437931633,
+          "baseline_tps": 2477.8963055624386,
+          "baseline_ratio": 0.9403799660875064,
+          "public_tps": 1836.3,
+          "public_ratio": 1.2689451853145801,
+          "mean_request_al": 5.018690270327511,
+          "baseline_al": 5.0849947609427,
+          "output_tokens": 75102,
+          "baseline_output_tokens": 73604,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/gsm8k-c8/measurement/result.json",
+          "sha256": "0c70ce6ebb3297a8d3f0503e54cf490ada85dee194c5bfa9acae039d06d68397",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 18656.0,
+            "accepted_tokens": 56414.0,
+            "counter_weighted_acceptance_length": 4.023906518010292,
+            "output_tokens_per_reported_round": 4.025621783876501,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17291.0,
+            "accepted_tokens": 56280.0,
+            "counter_weighted_acceptance_length": 4.254872477011162,
+            "output_tokens_per_reported_round": 4.256780984327107,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 456.78937342725203,
+          "baseline_tps": 452.56205138643674,
+          "baseline_ratio": 1.0093408672421047,
+          "public_tps": 607.9,
+          "public_ratio": 0.7514219006863827,
+          "mean_request_al": 3.602951985889853,
+          "baseline_al": 3.6132395919616225,
+          "output_tokens": 170311,
+          "baseline_output_tokens": 169100,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/humaneval-c1/measurement/result.json",
+          "sha256": "fb7e74fe10053111e14620218775ea72322bbbaeabd938afdc2b1f5616b4cdd0",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 55072.0,
+            "accepted_tokens": 115219.0,
+            "counter_weighted_acceptance_length": 3.092152091807089,
+            "output_tokens_per_reported_round": 3.0925152527600233,
+            "client_wall_ms_per_reported_round_c1": 6.770112074974825,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54595.0,
+            "accepted_tokens": 114502.0,
+            "counter_weighted_acceptance_length": 3.097298287388955,
+            "output_tokens_per_reported_round": 3.0973532374759594,
+            "client_wall_ms_per_reported_round_c1": 6.8440410060612225,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4047.940235295819,
+          "baseline_tps": 3930.9920413650525,
+          "baseline_ratio": 1.0297503003567914,
+          "public_tps": 4596.4,
+          "public_ratio": 0.8806762325506525,
+          "mean_request_al": 3.570921810119304,
+          "baseline_al": 3.5533463013094635,
+          "output_tokens": 171039,
+          "baseline_output_tokens": 167523,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/humaneval-c32/measurement/result.json",
+          "sha256": "c7f6454544c0c50b63c61c320fce68abe60477ca0237a2cad67280254437614b",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 12224.0,
+            "hit_ratio": 0.6653603309383845
+          },
+          "speculative_counters": {
+            "draft_rounds": 56030.0,
+            "accepted_tokens": 115010.0,
+            "counter_weighted_acceptance_length": 3.052650365875424,
+            "output_tokens_per_reported_round": 3.052632518293771,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54062.0,
+            "accepted_tokens": 113454.0,
+            "counter_weighted_acceptance_length": 3.0985905071954423,
+            "output_tokens_per_reported_round": 3.0987199881617404,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1937.490416736866,
+          "baseline_tps": 1890.4591194358468,
+          "baseline_ratio": 1.0248782408556152,
+          "public_tps": 2269.6,
+          "public_ratio": 0.8536704338812418,
+          "mean_request_al": 3.5898861399860658,
+          "baseline_al": 3.5838918781776687,
+          "output_tokens": 168130,
+          "baseline_output_tokens": 173309,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/humaneval-c8/measurement/result.json",
+          "sha256": "e1949b20c2ddf749348c7270fea995619c3f00ab198b92e0b957c5d63bc75294",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 54112.0,
+            "accepted_tokens": 114011.0,
+            "counter_weighted_acceptance_length": 3.1069448551153163,
+            "output_tokens_per_reported_round": 3.1070742164399765,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 56082.0,
+            "accepted_tokens": 117231.0,
+            "counter_weighted_acceptance_length": 3.090349844870012,
+            "output_tokens_per_reported_round": 3.0902785207374914,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 616.6962883991548,
+          "baseline_tps": 585.891700567139,
+          "baseline_ratio": 1.0525772729024787,
+          "public_tps": 666.6,
+          "public_ratio": 0.9251369462933615,
+          "mean_request_al": 4.668784994905177,
+          "baseline_al": 4.6837297998581935,
+          "output_tokens": 166603,
+          "baseline_output_tokens": 177499,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/math500-c1/measurement/result.json",
+          "sha256": "c46025d46a4a1604513ca39e7261fcea7eda160877d035b3b3df264109078c1c",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 40024.0,
+            "accepted_tokens": 126597.0,
+            "counter_weighted_acceptance_length": 4.1630271836897865,
+            "output_tokens_per_reported_round": 4.162577453527883,
+            "client_wall_ms_per_reported_round_c1": 6.749801371973992,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 44153.0,
+            "accepted_tokens": 133370.0,
+            "counter_weighted_acceptance_length": 4.020632799583267,
+            "output_tokens_per_reported_round": 4.020089235159559,
+            "client_wall_ms_per_reported_round_c1": 6.8614886185759945,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 5382.443743696445,
+          "baseline_tps": 5153.729955644625,
+          "baseline_ratio": 1.0443783027089577,
+          "public_tps": 5166.9,
+          "public_ratio": 1.0417162599811194,
+          "mean_request_al": 4.6624253219186516,
+          "baseline_al": 4.664229128424874,
+          "output_tokens": 171534,
+          "baseline_output_tokens": 170424,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/math500-c32/measurement/result.json",
+          "sha256": "a664e9245ad5b2b4950bd1b9f4168525031734db7b3dc5c2f19f64432ee2fe66",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 4096.0,
+            "hit_ratio": 0.4124874118831823
+          },
+          "speculative_counters": {
+            "draft_rounds": 42575.0,
+            "accepted_tokens": 128962.0,
+            "counter_weighted_acceptance_length": 4.029054609512625,
+            "output_tokens_per_reported_round": 4.028984145625367,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42091.0,
+            "accepted_tokens": 128342.0,
+            "counter_weighted_acceptance_length": 4.0491554013922215,
+            "output_tokens_per_reported_round": 4.048941578959873,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2540.224515248083,
+          "baseline_tps": 2448.6198473512027,
+          "baseline_ratio": 1.0374107348659998,
+          "public_tps": 2511.3,
+          "public_ratio": 1.0115177458878202,
+          "mean_request_al": 4.656597634796028,
+          "baseline_al": 4.651885199419197,
+          "output_tokens": 168253,
+          "baseline_output_tokens": 168505,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/math500-c8/measurement/result.json",
+          "sha256": "9a86f7b918d93be369947d20d850c22da1755752e91e38667ff8699d5b7de4d6",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 41087.0,
+            "accepted_tokens": 127169.0,
+            "counter_weighted_acceptance_length": 4.095115243264293,
+            "output_tokens_per_reported_round": 4.095042227468542,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42025.0,
+            "accepted_tokens": 126493.0,
+            "counter_weighted_acceptance_length": 4.009946460440214,
+            "output_tokens_per_reported_round": 4.009637120761451,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 536.4617404519456,
+          "baseline_tps": 520.0941833334408,
+          "baseline_ratio": 1.0314703714115783,
+          "public_tps": 604.1,
+          "public_ratio": 0.8880346638833729,
+          "mean_request_al": 4.1580827120507555,
+          "baseline_al": 4.1411322882616,
+          "output_tokens": 121695,
+          "baseline_output_tokens": 127000,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/mbpp-c1/measurement/result.json",
+          "sha256": "6b286c01ff6d12e5dcdb9f217f8545d75181b845c499791af2c3fff8df3952af",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 33793.0,
+            "accepted_tokens": 87891.0,
+            "counter_weighted_acceptance_length": 3.600864084277809,
+            "output_tokens_per_reported_round": 3.6011895954783535,
+            "client_wall_ms_per_reported_round_c1": 6.712854475781457,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36108.0,
+            "accepted_tokens": 90856.0,
+            "counter_weighted_acceptance_length": 3.516229090506259,
+            "output_tokens_per_reported_round": 3.51722609947934,
+            "client_wall_ms_per_reported_round_c1": 6.762671477954963,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4446.035572863755,
+          "baseline_tps": 4052.6379818416567,
+          "baseline_ratio": 1.0970719794821953,
+          "public_tps": 5017.9,
+          "public_ratio": 0.8860351088829501,
+          "mean_request_al": 4.214428254492776,
+          "baseline_al": 4.1590445890294045,
+          "output_tokens": 129375,
+          "baseline_output_tokens": 108092,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/mbpp-c32/measurement/result.json",
+          "sha256": "ea24c34f45244bcfc4300770a84efc3c259576b4a1f5dd5c9b75b41f2ca345f2",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 36603.0,
+            "accepted_tokens": 92738.0,
+            "counter_weighted_acceptance_length": 3.533617463049477,
+            "output_tokens_per_reported_round": 3.534546348659946,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 30295.0,
+            "accepted_tokens": 77747.0,
+            "counter_weighted_acceptance_length": 3.5663310777356,
+            "output_tokens_per_reported_round": 3.567981515101502,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2117.949372236383,
+          "baseline_tps": 2068.103062642756,
+          "baseline_ratio": 1.0241024301419148,
+          "public_tps": 2197.2,
+          "public_ratio": 0.963931081483881,
+          "mean_request_al": 4.152439548542985,
+          "baseline_al": 4.079288467148133,
+          "output_tokens": 136261,
+          "baseline_output_tokens": 127667,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/mbpp-c8/measurement/result.json",
+          "sha256": "615ed4f8b0e50fc3bb70b9fa8a5402b770a8fdf978249ab2efc4fbe760713392",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 38908.0,
+            "accepted_tokens": 97315.0,
+            "counter_weighted_acceptance_length": 3.501156574483397,
+            "output_tokens_per_reported_round": 3.5021332373804874,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36571.0,
+            "accepted_tokens": 91058.0,
+            "counter_weighted_acceptance_length": 3.489896365973039,
+            "output_tokens_per_reported_round": 3.4909354406496953,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 390.17104805806963,
+          "baseline_tps": 386.8829077411882,
+          "baseline_ratio": 1.0084990581157467,
+          "public_tps": 570.2,
+          "public_ratio": 0.6842705157103992,
+          "mean_request_al": 3.0395582410023296,
+          "baseline_al": 3.018027097221289,
+          "output_tokens": 83652,
+          "baseline_output_tokens": 75595,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/mt-bench-c1/measurement/result.json",
+          "sha256": "32cfef50fca6a55dfa87016ff1125a13e15d7ee22dd37866bf33050ed128d4ac",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 32303.0,
+            "accepted_tokens": 51295.0,
+            "counter_weighted_acceptance_length": 2.5879330093180197,
+            "output_tokens_per_reported_round": 2.589604680679813,
+            "client_wall_ms_per_reported_round_c1": 6.637101070334667,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29171.0,
+            "accepted_tokens": 46377.0,
+            "counter_weighted_acceptance_length": 2.589832367762504,
+            "output_tokens_per_reported_round": 2.5914435569572523,
+            "client_wall_ms_per_reported_round_c1": 6.698263234443124,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 2848.221987155443,
+          "baseline_tps": 2474.7686050872117,
+          "baseline_ratio": 1.150904363866807,
+          "public_tps": 3935.4,
+          "public_ratio": 0.7237439617714699,
+          "mean_request_al": 3.1039169714078407,
+          "baseline_al": 3.1262828182932587,
+          "output_tokens": 77419,
+          "baseline_output_tokens": 75373,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/mt-bench-c32/measurement/result.json",
+          "sha256": "ba871bd0a3714d7fc5948cc41c599c8e6d7afb598e92b6d0606955544ac18830",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 1856.0,
+            "hit_ratio": 0.38220757825370677
+          },
+          "speculative_counters": {
+            "draft_rounds": 30159.0,
+            "accepted_tokens": 47216.0,
+            "counter_weighted_acceptance_length": 2.5655691501707616,
+            "output_tokens_per_reported_round": 2.56702808448556,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29348.0,
+            "accepted_tokens": 45987.0,
+            "counter_weighted_acceptance_length": 2.5669551587842445,
+            "output_tokens_per_reported_round": 2.5682499659261278,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1585.7105250834184,
+          "baseline_tps": 1420.6886171250956,
+          "baseline_ratio": 1.1161562822205622,
+          "public_tps": 2038.2,
+          "public_ratio": 0.7779955475828763,
+          "mean_request_al": 3.064522947691854,
+          "baseline_al": 3.085772116034379,
+          "output_tokens": 81018,
+          "baseline_output_tokens": 81808,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_n64_kw2/on/mt-bench-c8/measurement/result.json",
+          "sha256": "35cf4792279b068a77f4b1b4762b98b0e3de0c8b2e5bcc9837cf69c4573f9271",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 256.0,
+            "hit_ratio": 0.05271828665568369
+          },
+          "speculative_counters": {
+            "draft_rounds": 31956.0,
+            "accepted_tokens": 49018.0,
+            "counter_weighted_acceptance_length": 2.533921642258105,
+            "output_tokens_per_reported_round": 2.5352985354862936,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 31640.0,
+            "accepted_tokens": 50127.0,
+            "counter_weighted_acceptance_length": 2.58429203539823,
+            "output_tokens_per_reported_round": 2.5855878634639695,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        }
+      ],
+      "on": {
+        "valid": 15,
+        "geomean_baseline_ratio": 1.0406718942382824,
+        "minimum_baseline_ratio": 0.9403799660875064
+      },
+      "off": {
+        "valid": 0,
+        "geomean_baseline_ratio": null,
+        "minimum_baseline_ratio": null
+      }
+    },
+    {
+      "id": "nt_m32_s2_256",
+      "valid": 15,
+      "meets_public_90pct": 7,
+      "rows": [
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 613.1559398604139,
+          "baseline_tps": 604.9688790020192,
+          "baseline_ratio": 1.013533028131795,
+          "public_tps": 646.3,
+          "public_ratio": 0.948717220888773,
+          "mean_request_al": 5.016815355844263,
+          "baseline_al": 5.12612350876494,
+          "output_tokens": 74411,
+          "baseline_output_tokens": 74184,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/gsm8k-c1/measurement/result.json",
+          "sha256": "b81d26c960e5a83fbde3209acd38e654195c935190ee9dba99ee5b1cadea3bd3",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 17881.0,
+            "accepted_tokens": 56501.0,
+            "counter_weighted_acceptance_length": 4.159834461159891,
+            "output_tokens_per_reported_round": 4.161456294390694,
+            "client_wall_ms_per_reported_round_c1": 6.786946066832618,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17892.0,
+            "accepted_tokens": 56261.0,
+            "counter_weighted_acceptance_length": 4.144477978985021,
+            "output_tokens_per_reported_round": 4.146210596914822,
+            "client_wall_ms_per_reported_round_c1": 6.853593202603374,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 3849.6535932624433,
+          "baseline_tps": 3908.0077827507994,
+          "baseline_ratio": 0.9850680467562218,
+          "public_tps": 2619.3,
+          "public_ratio": 1.4697261074571233,
+          "mean_request_al": 5.013605642985809,
+          "baseline_al": 5.0051988699394085,
+          "output_tokens": 72189,
+          "baseline_output_tokens": 77198,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/gsm8k-c32/measurement/result.json",
+          "sha256": "716df6796f3d20d8eadaabc9719ed133bbf3036d8af09de1f41f6eb35b1ee21c",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 1984.0,
+            "hit_ratio": 0.2431968619759745
+          },
+          "speculative_counters": {
+            "draft_rounds": 17378.0,
+            "accepted_tokens": 54777.0,
+            "counter_weighted_acceptance_length": 4.152088847968696,
+            "output_tokens_per_reported_round": 4.1540453446886865,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 18686.0,
+            "accepted_tokens": 58475.0,
+            "counter_weighted_acceptance_length": 4.129348175104356,
+            "output_tokens_per_reported_round": 4.131328267151878,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "gsm8k",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2301.0487243779025,
+          "baseline_tps": 2477.8963055624386,
+          "baseline_ratio": 0.928629950822581,
+          "public_tps": 1836.3,
+          "public_ratio": 1.253089758959812,
+          "mean_request_al": 5.104945328739456,
+          "baseline_al": 5.0849947609427,
+          "output_tokens": 79757,
+          "baseline_output_tokens": 73604,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/gsm8k-c8/measurement/result.json",
+          "sha256": "3364c214de6fbf00e6d7d1bbb496fc49e69977e4384a31dd86bd0b55010b7137",
+          "measured_prefix_tokens": {
+            "queries": 8158.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 19832.0,
+            "accepted_tokens": 59890.0,
+            "counter_weighted_acceptance_length": 4.0198668818071805,
+            "output_tokens_per_reported_round": 4.021631706333199,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 17291.0,
+            "accepted_tokens": 56280.0,
+            "counter_weighted_acceptance_length": 4.254872477011162,
+            "output_tokens_per_reported_round": 4.256780984327107,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 454.675981501061,
+          "baseline_tps": 452.56205138643674,
+          "baseline_ratio": 1.0046710282228661,
+          "public_tps": 607.9,
+          "public_ratio": 0.7479453553233444,
+          "mean_request_al": 3.604122399922468,
+          "baseline_al": 3.6132395919616225,
+          "output_tokens": 171169,
+          "baseline_output_tokens": 169100,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/humaneval-c1/measurement/result.json",
+          "sha256": "a3214801c013e2417e090be171066a8cbf896addb40c6a8bddd48b0e7c91f5ed",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 55434.0,
+            "accepted_tokens": 115716.0,
+            "counter_weighted_acceptance_length": 3.0874553523108563,
+            "output_tokens_per_reported_round": 3.087798102247718,
+            "client_wall_ms_per_reported_round_c1": 6.791205667063617,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54595.0,
+            "accepted_tokens": 114502.0,
+            "counter_weighted_acceptance_length": 3.097298287388955,
+            "output_tokens_per_reported_round": 3.0973532374759594,
+            "client_wall_ms_per_reported_round_c1": 6.8440410060612225,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4084.6905559100946,
+          "baseline_tps": 3930.9920413650525,
+          "baseline_ratio": 1.0390991670620808,
+          "public_tps": 4596.4,
+          "public_ratio": 0.8886716899987153,
+          "mean_request_al": 3.5880155944919085,
+          "baseline_al": 3.5533463013094635,
+          "output_tokens": 172770,
+          "baseline_output_tokens": 167523,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/humaneval-c32/measurement/result.json",
+          "sha256": "28e586a8376a3c2d2b39787341eefe6f80b7b196087c517172a23ac2d87b48b3",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 12224.0,
+            "hit_ratio": 0.6653603309383845
+          },
+          "speculative_counters": {
+            "draft_rounds": 56520.0,
+            "accepted_tokens": 116241.0,
+            "counter_weighted_acceptance_length": 3.0566348195329085,
+            "output_tokens_per_reported_round": 3.0567940552016983,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 54062.0,
+            "accepted_tokens": 113454.0,
+            "counter_weighted_acceptance_length": 3.0985905071954423,
+            "output_tokens_per_reported_round": 3.0987199881617404,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "humaneval",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1912.1758275040531,
+          "baseline_tps": 1890.4591194358468,
+          "baseline_ratio": 1.0114875311742721,
+          "public_tps": 2269.6,
+          "public_ratio": 0.8425166670356244,
+          "mean_request_al": 3.5834027507751367,
+          "baseline_al": 3.5838918781776687,
+          "output_tokens": 171405,
+          "baseline_output_tokens": 173309,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/humaneval-c8/measurement/result.json",
+          "sha256": "0f997af0471a649f9152b72b0ab8b461fbd1df71d9162638847a6134a0d88d5e",
+          "measured_prefix_tokens": {
+            "queries": 18372.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 55977.0,
+            "accepted_tokens": 115436.0,
+            "counter_weighted_acceptance_length": 3.0622041195491003,
+            "output_tokens_per_reported_round": 3.062061203708666,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 56082.0,
+            "accepted_tokens": 117231.0,
+            "counter_weighted_acceptance_length": 3.090349844870012,
+            "output_tokens_per_reported_round": 3.0902785207374914,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 609.2614564254687,
+          "baseline_tps": 585.891700567139,
+          "baseline_ratio": 1.039887501112762,
+          "public_tps": 666.6,
+          "public_ratio": 0.9139835829965027,
+          "mean_request_al": 4.659535547622825,
+          "baseline_al": 4.6837297998581935,
+          "output_tokens": 166265,
+          "baseline_output_tokens": 177499,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/math500-c1/measurement/result.json",
+          "sha256": "d1a58733ec3cce1fa0fba54d92e8e186edd0ddbe0e594a61d33619e7eb7fcb05",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 40300.0,
+            "accepted_tokens": 125961.0,
+            "counter_weighted_acceptance_length": 4.125583126550868,
+            "output_tokens_per_reported_round": 4.125682382133995,
+            "client_wall_ms_per_reported_round_c1": 6.771612316228463,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 44153.0,
+            "accepted_tokens": 133370.0,
+            "counter_weighted_acceptance_length": 4.020632799583267,
+            "output_tokens_per_reported_round": 4.020089235159559,
+            "client_wall_ms_per_reported_round_c1": 6.8614886185759945,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 5331.291949165243,
+          "baseline_tps": 5153.729955644625,
+          "baseline_ratio": 1.0344531038779288,
+          "public_tps": 5166.9,
+          "public_ratio": 1.0318163597447683,
+          "mean_request_al": 4.707450926544993,
+          "baseline_al": 4.664229128424874,
+          "output_tokens": 165303,
+          "baseline_output_tokens": 170424,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/math500-c32/measurement/result.json",
+          "sha256": "6be012f1987034f2fa5d453a30a7828cc20dabfa4cb8de9ce475062d338b9483",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 4096.0,
+            "hit_ratio": 0.4124874118831823
+          },
+          "speculative_counters": {
+            "draft_rounds": 40619.0,
+            "accepted_tokens": 124702.0,
+            "counter_weighted_acceptance_length": 4.0700411137644945,
+            "output_tokens_per_reported_round": 4.069597971392698,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42091.0,
+            "accepted_tokens": 128342.0,
+            "counter_weighted_acceptance_length": 4.0491554013922215,
+            "output_tokens_per_reported_round": 4.048941578959873,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "math500",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2517.544479488252,
+          "baseline_tps": 2448.6198473512027,
+          "baseline_ratio": 1.0281483596613041,
+          "public_tps": 2511.3,
+          "public_ratio": 1.0024865525776496,
+          "mean_request_al": 4.618533597158095,
+          "baseline_al": 4.651885199419197,
+          "output_tokens": 175194,
+          "baseline_output_tokens": 168505,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/math500-c8/measurement/result.json",
+          "sha256": "c95c2b109f8f05a6e0f354b07148d20295013087f7af9a293285d5b8c741571e",
+          "measured_prefix_tokens": {
+            "queries": 9930.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 43299.0,
+            "accepted_tokens": 131904.0,
+            "counter_weighted_acceptance_length": 4.046352109748494,
+            "output_tokens_per_reported_round": 4.046144252754106,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 42025.0,
+            "accepted_tokens": 126493.0,
+            "counter_weighted_acceptance_length": 4.009946460440214,
+            "output_tokens_per_reported_round": 4.009637120761451,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 534.2925391715776,
+          "baseline_tps": 520.0941833334408,
+          "baseline_ratio": 1.0272995859079508,
+          "public_tps": 604.1,
+          "public_ratio": 0.8844438655381188,
+          "mean_request_al": 4.155704450459171,
+          "baseline_al": 4.1411322882616,
+          "output_tokens": 121116,
+          "baseline_output_tokens": 127000,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/mbpp-c1/measurement/result.json",
+          "sha256": "86a2d4192bca435356a66c0a3fcb3228825d5cee90b7b14dad52795ab3394604",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 33672.0,
+            "accepted_tokens": 87420.0,
+            "counter_weighted_acceptance_length": 3.5962223806129723,
+            "output_tokens_per_reported_round": 3.596935138987883,
+            "client_wall_ms_per_reported_round_c1": 6.732145548139121,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36108.0,
+            "accepted_tokens": 90856.0,
+            "counter_weighted_acceptance_length": 3.516229090506259,
+            "output_tokens_per_reported_round": 3.51722609947934,
+            "client_wall_ms_per_reported_round_c1": 6.762671477954963,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 4363.058301755855,
+          "baseline_tps": 4052.6379818416567,
+          "baseline_ratio": 1.076597100778573,
+          "public_tps": 5017.9,
+          "public_ratio": 0.869498854452232,
+          "mean_request_al": 4.233503360032028,
+          "baseline_al": 4.1590445890294045,
+          "output_tokens": 120557,
+          "baseline_output_tokens": 108092,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/mbpp-c32/measurement/result.json",
+          "sha256": "2461db982414995105ac1f64402fdda9e79c53f51866aff3ca538a64e1ecbc6b",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 33656.0,
+            "accepted_tokens": 86874.0,
+            "counter_weighted_acceptance_length": 3.581233658188733,
+            "output_tokens_per_reported_round": 3.582035892560019,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 30295.0,
+            "accepted_tokens": 77747.0,
+            "counter_weighted_acceptance_length": 3.5663310777356,
+            "output_tokens_per_reported_round": 3.567981515101502,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mbpp",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 2095.3568772066274,
+          "baseline_tps": 2068.103062642756,
+          "baseline_ratio": 1.0131781703998082,
+          "public_tps": 2197.2,
+          "public_ratio": 0.9536486788670251,
+          "mean_request_al": 4.161739061981322,
+          "baseline_al": 4.079288467148133,
+          "output_tokens": 116980,
+          "baseline_output_tokens": 127667,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/mbpp-c8/measurement/result.json",
+          "sha256": "accfab99842851d9c778bf5f398ae20934982fb195765cef335dffe281663746",
+          "measured_prefix_tokens": {
+            "queries": 2580.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 33200.0,
+            "accepted_tokens": 83736.0,
+            "counter_weighted_acceptance_length": 3.5221686746987952,
+            "output_tokens_per_reported_round": 3.5234939759036146,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 36571.0,
+            "accepted_tokens": 91058.0,
+            "counter_weighted_acceptance_length": 3.489896365973039,
+            "output_tokens_per_reported_round": 3.4909354406496953,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 1,
+          "output_tps": 388.1493280951619,
+          "baseline_tps": 386.8829077411882,
+          "baseline_ratio": 1.0032733944266694,
+          "public_tps": 570.2,
+          "public_ratio": 0.6807248826642613,
+          "mean_request_al": 3.0404286774783813,
+          "baseline_al": 3.018027097221289,
+          "output_tokens": 84580,
+          "baseline_output_tokens": 75595,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/mt-bench-c1/measurement/result.json",
+          "sha256": "99db10aa58c8bdb3bb425baad76f966b4fc4c42143dc6d0fa5ea4ee06520f767",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 0.0,
+            "hit_ratio": 0.0
+          },
+          "speculative_counters": {
+            "draft_rounds": 32776.0,
+            "accepted_tokens": 51752.0,
+            "counter_weighted_acceptance_length": 2.5789602147913104,
+            "output_tokens_per_reported_round": 2.580546741518184,
+            "client_wall_ms_per_reported_round_c1": 6.648334944136541,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29171.0,
+            "accepted_tokens": 46377.0,
+            "counter_weighted_acceptance_length": 2.589832367762504,
+            "output_tokens_per_reported_round": 2.5914435569572523,
+            "client_wall_ms_per_reported_round_c1": 6.698263234443124,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 32,
+          "output_tps": 2794.551244391044,
+          "baseline_tps": 2474.7686050872117,
+          "baseline_ratio": 1.1292171876782648,
+          "public_tps": 3935.4,
+          "public_ratio": 0.7101060233752716,
+          "mean_request_al": 3.0887009803382988,
+          "baseline_al": 3.1262828182932587,
+          "output_tokens": 77389,
+          "baseline_output_tokens": 75373,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/mt-bench-c32/measurement/result.json",
+          "sha256": "d909ba96f120f6b3a263929bf9820518ccbf968d2f22e97f9c7235daf613eb15",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 1856.0,
+            "hit_ratio": 0.38220757825370677
+          },
+          "speculative_counters": {
+            "draft_rounds": 30436.0,
+            "accepted_tokens": 46910.0,
+            "counter_weighted_acceptance_length": 2.5412669207517413,
+            "output_tokens_per_reported_round": 2.5426797213825734,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 29348.0,
+            "accepted_tokens": 45987.0,
+            "counter_weighted_acceptance_length": 2.5669551587842445,
+            "output_tokens_per_reported_round": 2.5682499659261278,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        },
+        {
+          "dataset": "mt-bench",
+          "sd": "on",
+          "c": 8,
+          "output_tps": 1623.613685093915,
+          "baseline_tps": 1420.6886171250956,
+          "baseline_ratio": 1.1428357104595224,
+          "public_tps": 2038.2,
+          "public_ratio": 0.7965919365586865,
+          "mean_request_al": 3.1249389451059857,
+          "baseline_al": 3.085772116034379,
+          "output_tokens": 79975,
+          "baseline_output_tokens": 81808,
+          "result": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/nt-model-results/nt_m32_s2_256/on/mt-bench-c8/measurement/result.json",
+          "sha256": "914bb1d7e804ee275b91dd4aec80e8034b8709ab8834686a8bb6e529b142aeb6",
+          "measured_prefix_tokens": {
+            "queries": 4856.0,
+            "hits": 256.0,
+            "hit_ratio": 0.05271828665568369
+          },
+          "speculative_counters": {
+            "draft_rounds": 30875.0,
+            "accepted_tokens": 49049.0,
+            "counter_weighted_acceptance_length": 2.5886315789473686,
+            "output_tokens_per_reported_round": 2.5902834008097164,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          },
+          "baseline_speculative_counters": {
+            "draft_rounds": 31640.0,
+            "accepted_tokens": 50127.0,
+            "counter_weighted_acceptance_length": 2.58429203539823,
+            "output_tokens_per_reported_round": 2.5855878634639695,
+            "client_wall_ms_per_reported_round_c1": null,
+            "scope": "Server metric snapshot deltas. C1 wall/round includes prefill and client/scheduling overhead; NOT GPU kernel latency."
+          }
+        }
+      ],
+      "on": {
+        "valid": 15,
+        "geomean_baseline_ratio": 1.030569282865599,
+        "minimum_baseline_ratio": 0.928629950822581
+      },
+      "off": {
+        "valid": 0,
+        "geomean_baseline_ratio": null,
+        "minimum_baseline_ratio": null
+      }
+    }
+  ]
+}

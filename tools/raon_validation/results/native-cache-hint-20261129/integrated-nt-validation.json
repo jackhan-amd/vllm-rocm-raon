@@ -1,0 +1,949 @@
+{
+  "status": "PASS",
+  "default_changed": false,
+  "model_precision_changed": false,
+  "cross_checks": [
+    {
+      "tokens": 1,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 1,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 1,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 1,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 1,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 8,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 8,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 8,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 8,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 8,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 32,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 32,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 32,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 32,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 32,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 64,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 64,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 64,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 64,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 64,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 128,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 128,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 128,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 128,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 128,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 256,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 256,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 256,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 256,
+      "bitwise_equal": true
+    },
+    {
+      "tokens": 256,
+      "bitwise_equal": true
+    }
+  ],
+  "original_sha256": "54fdb48760f3499b5b33df2ab8f6bd246c8a58a9fe3b054a2dd58bb26cb5d24a",
+  "candidate_sha256": "e8fad398c71acdb43968a9a35c2cfcda6ea17827965094f55a0239c61232a243",
+  "validation": {
+    "cases": [
+      {
+        "tokens": 1,
+        "flydsl_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0007865896914154291,
+          "reference_rms": 1.7561523914337158,
+          "relative_rms": 0.000447905144936346,
+          "max_abs": 0.015625,
+          "reference_peak": 9.0625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "triton_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0007865896914154291,
+          "reference_rms": 1.7561523914337158,
+          "relative_rms": 0.000447905144936346,
+          "max_abs": 0.015625,
+          "reference_peak": 9.0625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0007865896914154291,
+          "reference_rms": 1.7561523914337158,
+          "relative_rms": 0.000447905144936346,
+          "max_abs": 0.015625,
+          "reference_peak": 9.0625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_triton": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 1.7561554908752441,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 9.0625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "graph_replay_0": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 1.8419749736785889,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 8.8125,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_1": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 1.8945012092590332,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 9.3125,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_2": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.026920795440674,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 9.5,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "changed_routes_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.001565938931889832,
+          "reference_rms": 2.0269157886505127,
+          "relative_rms": 0.0007725722699769429,
+          "max_abs": 0.03125,
+          "reference_peak": 9.5,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "kernel_witness": {
+          "expected_m": 32,
+          "stages": {
+            "1": true,
+            "2": true,
+            "route_prepare": true
+          },
+          "kernels": [
+            "_ZN5aiter30fused_mx_quant_moe_sort_kernelIDF16bDB8_Li256ELi16EEEvPT0_PhPKT_PKiS9_PKfiiiiiiiiib.kd",
+            "mfma_moe1_silu_mul_afp8_wfp8_fp8_t32x128x256_pm1_fp8q_sort_async_gui_situv2_v33.kd",
+            "mfma_moe2_afp8_wfp8_bf16_cshuffle_t32x128x256_vscale_fix3_fp4opt_v1_pm1_async_acc0_abuffer.kd",
+            "raon_mxfp8_route_prepare_0.kd",
+            "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<8, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul>) [clone .kd]"
+          ]
+        }
+      },
+      {
+        "tokens": 8,
+        "flydsl_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.001537681557238102,
+          "reference_rms": 1.9933562278747559,
+          "relative_rms": 0.0007714032924649511,
+          "max_abs": 0.03125,
+          "reference_peak": 14.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "triton_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0015366252046078444,
+          "reference_rms": 1.9933562278747559,
+          "relative_rms": 0.0007708733557604696,
+          "max_abs": 0.03125,
+          "reference_peak": 14.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.001537681557238102,
+          "reference_rms": 1.9933562278747559,
+          "relative_rms": 0.0007714032924649511,
+          "max_abs": 0.03125,
+          "reference_peak": 14.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_triton": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 6.120793841546401e-05,
+          "reference_rms": 1.9933600425720215,
+          "relative_rms": 3.070591218257177e-05,
+          "max_abs": 0.015625,
+          "reference_peak": 14.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "graph_replay_0": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.0162417888641357,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 18.0,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_1": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.103203773498535,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 14.375,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_2": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.2625648975372314,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 21.75,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "changed_routes_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0023025928530842066,
+          "reference_rms": 2.2625372409820557,
+          "relative_rms": 0.0010177038465385723,
+          "max_abs": 0.0625,
+          "reference_peak": 21.75,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "kernel_witness": {
+          "expected_m": 32,
+          "stages": {
+            "1": true,
+            "2": true,
+            "route_prepare": true
+          },
+          "kernels": [
+            "_ZN5aiter30fused_mx_quant_moe_sort_kernelIDF16bDB8_Li256ELi16EEEvPT0_PhPKT_PKiS9_PKfiiiiiiiiib.kd",
+            "mfma_moe1_silu_mul_afp8_wfp8_fp8_t32x128x256_pm1_fp8q_sort_async_gui_situv2_v33.kd",
+            "mfma_moe2_afp8_wfp8_bf16_cshuffle_t32x128x256_vscale_fix3_fp4opt_v1_pm1_async_acc0_abuffer.kd",
+            "raon_mxfp8_route_prepare_0.kd",
+            "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<8, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul>) [clone .kd]"
+          ]
+        }
+      },
+      {
+        "tokens": 32,
+        "flydsl_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0030881615821272135,
+          "reference_rms": 1.9878900051116943,
+          "relative_rms": 0.0015534871517972634,
+          "max_abs": 0.1171875,
+          "reference_peak": 21.125,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "triton_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.003087888937443495,
+          "reference_rms": 1.9878900051116943,
+          "relative_rms": 0.0015533499989955402,
+          "max_abs": 0.1171875,
+          "reference_peak": 21.125,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0030881615821272135,
+          "reference_rms": 1.9878900051116943,
+          "relative_rms": 0.0015534871517972634,
+          "max_abs": 0.1171875,
+          "reference_peak": 21.125,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_triton": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 6.115135329309851e-05,
+          "reference_rms": 1.9878714084625244,
+          "relative_rms": 3.076222789500991e-05,
+          "max_abs": 0.03125,
+          "reference_peak": 21.125,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "graph_replay_0": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.015537738800049,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 21.125,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_1": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.1068108081817627,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 20.75,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_2": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.2089884281158447,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 22.375,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "changed_routes_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0025837686844170094,
+          "reference_rms": 2.2089943885803223,
+          "relative_rms": 0.001169658328592472,
+          "max_abs": 0.125,
+          "reference_peak": 22.375,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "kernel_witness": {
+          "expected_m": 32,
+          "stages": {
+            "1": true,
+            "2": true,
+            "route_prepare": true
+          },
+          "kernels": [
+            "_ZN5aiter30fused_mx_quant_moe_sort_kernelIDF16bDB8_Li256ELi16EEEvPT0_PhPKT_PKiS9_PKfiiiiiiiiib.kd",
+            "__amd_rocclr_fillBufferUnAligned.kd",
+            "mfma_moe1_silu_mul_afp8_wfp8_fp8_t32x128x256_pm1_fp8q_sort_async_gui_situv2_v33.kd",
+            "mfma_moe2_afp8_wfp8_bf16_cshuffle_t32x128x256_vscale_fix3_fp4opt_v1_pm1_async_acc0_abuffer.kd",
+            "raon_mxfp8_route_prepare_0.kd",
+            "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<8, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul>) [clone .kd]"
+          ]
+        }
+      },
+      {
+        "tokens": 64,
+        "flydsl_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0023110194597393274,
+          "reference_rms": 1.9906063079833984,
+          "relative_rms": 0.0011609625923875056,
+          "max_abs": 0.125,
+          "reference_peak": 20.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "triton_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0023111137561500072,
+          "reference_rms": 1.9906063079833984,
+          "relative_rms": 0.0011610099630857203,
+          "max_abs": 0.125,
+          "reference_peak": 20.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0023110194597393274,
+          "reference_rms": 1.9906063079833984,
+          "relative_rms": 0.0011609625923875056,
+          "max_abs": 0.125,
+          "reference_peak": 20.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_triton": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 9.968596714315936e-05,
+          "reference_rms": 1.9905967712402344,
+          "relative_rms": 5.007843305254151e-05,
+          "max_abs": 0.03125,
+          "reference_peak": 20.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "graph_replay_0": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.01477313041687,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 27.125,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_1": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.0887439250946045,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 22.0,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_2": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.212775230407715,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 22.5,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "changed_routes_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0025026528164744377,
+          "reference_rms": 2.2127797603607178,
+          "relative_rms": 0.0011309995062800404,
+          "max_abs": 0.125,
+          "reference_peak": 22.5,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "kernel_witness": {
+          "expected_m": 32,
+          "stages": {
+            "1": true,
+            "2": true
+          },
+          "kernels": [
+            "_ZN5aiter30fused_mx_quant_moe_sort_kernelIDF16bDB8_Li256ELi16EEEvPT0_PhPKT_PKiS9_PKfiiiiiiiiib.kd",
+            "__amd_rocclr_fillBufferUnAligned.kd",
+            "mfma_moe1_silu_mul_afp8_wfp8_fp8_t32x128x256_pm1_fp8q_sort_async_gui_situv2_v33.kd",
+            "mfma_moe2_afp8_wfp8_bf16_cshuffle_t32x128x256_vscale_fix3_fp4opt_v1_pm1_async_acc0_abuffer.kd",
+            "p0v2_kernel_0.kd",
+            "p23_kernel_1.kd",
+            "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16tofloat32_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16tofloat32_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<8, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul>) [clone .kd]"
+          ]
+        }
+      },
+      {
+        "tokens": 128,
+        "flydsl_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.002751705003902316,
+          "reference_rms": 2.0108611583709717,
+          "relative_rms": 0.001368421182361249,
+          "max_abs": 0.1875,
+          "reference_peak": 23.875,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "triton_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0027515748515725136,
+          "reference_rms": 2.0108611583709717,
+          "relative_rms": 0.0013683564576888068,
+          "max_abs": 0.1875,
+          "reference_peak": 23.875,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.002751705003902316,
+          "reference_rms": 2.0108611583709717,
+          "relative_rms": 0.001368421182361249,
+          "max_abs": 0.1875,
+          "reference_peak": 23.875,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_triton": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 7.018593169050291e-05,
+          "reference_rms": 2.0108678340911865,
+          "relative_rms": 3.490330418568931e-05,
+          "max_abs": 0.03125,
+          "reference_peak": 23.875,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "graph_replay_0": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.0351388454437256,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 22.875,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_1": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.1085989475250244,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 25.875,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_2": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.2288670539855957,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 26.625,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "changed_routes_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.00242405547760427,
+          "reference_rms": 2.228868246078491,
+          "relative_rms": 0.0010875723506174914,
+          "max_abs": 0.125,
+          "reference_peak": 26.625,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "kernel_witness": {
+          "expected_m": 32,
+          "stages": {
+            "1": true,
+            "2": true
+          },
+          "kernels": [
+            "_ZN5aiter30fused_mx_quant_moe_sort_kernelIDF16bDB8_Li256ELi16EEEvPT0_PhPKT_PKiS9_PKfiiiiiiiiib.kd",
+            "__amd_rocclr_fillBufferUnAligned.kd",
+            "mfma_moe1_silu_mul_afp8_wfp8_fp8_t32x128x256_pm1_fp8q_sort_async_gui_situv2_v33.kd",
+            "mfma_moe2_afp8_wfp8_bf16_cshuffle_t32x128x256_vscale_fix3_fp4opt_v1_pm1_async_acc0_abuffer.kd",
+            "p0v2_kernel_0.kd",
+            "p23_kernel_1.kd",
+            "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16tofloat32_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16tofloat32_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<8, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul>) [clone .kd]"
+          ]
+        }
+      },
+      {
+        "tokens": 256,
+        "flydsl_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0025975736789405346,
+          "reference_rms": 2.0032360553741455,
+          "relative_rms": 0.0012966887611532054,
+          "max_abs": 0.21875,
+          "reference_peak": 23.375,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "triton_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.002597007667645812,
+          "reference_rms": 2.0032360553741455,
+          "relative_rms": 0.0012964062126771014,
+          "max_abs": 0.21875,
+          "reference_peak": 23.375,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_legacy_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0025975736789405346,
+          "reference_rms": 2.0032360553741455,
+          "relative_rms": 0.0012966887611532054,
+          "max_abs": 0.21875,
+          "reference_peak": 23.375,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "flydsl_vs_triton": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 8.34597522043623e-05,
+          "reference_rms": 2.003242015838623,
+          "relative_rms": 4.166234111729296e-05,
+          "max_abs": 0.03125,
+          "reference_peak": 23.375,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "graph_replay_0": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.0232362747192383,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 25.625,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_1": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.0950281620025635,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 28.25,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "graph_replay_2": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.0,
+          "reference_rms": 2.2229177951812744,
+          "relative_rms": 0.0,
+          "max_abs": 0.0,
+          "reference_peak": 26.125,
+          "limits": {
+            "relative_rms": 0,
+            "relative_peak": 0,
+            "atol": 0
+          }
+        },
+        "changed_routes_vs_native_gold": {
+          "pass": true,
+          "finite": true,
+          "rms_error": 0.002835358725860715,
+          "reference_rms": 2.222921371459961,
+          "relative_rms": 0.0012755101292667495,
+          "max_abs": 0.1875,
+          "reference_peak": 26.125,
+          "limits": {
+            "relative_rms": 0.01,
+            "relative_peak": 0.02,
+            "atol": 1e-05
+          }
+        },
+        "kernel_witness": {
+          "expected_m": 32,
+          "stages": {
+            "1": true,
+            "2": true
+          },
+          "kernels": [
+            "_ZN5aiter30fused_mx_quant_moe_sort_kernelIDF16bDB8_Li256ELi16EEEvPT0_PhPKT_PKiS9_PKfiiiiiiiiib.kd",
+            "__amd_rocclr_fillBufferUnAligned.kd",
+            "mfma_moe1_silu_mul_afp8_wfp8_fp8_t32x128x256_pm1_fp8q_sort_async_gui_situv2_v33.kd",
+            "mfma_moe2_afp8_wfp8_bf16_cshuffle_t32x128x256_vscale_fix3_fp4opt_v1_pm1_async_acc0_abuffer.kd",
+            "p0v2_kernel_0.kd",
+            "p23_kernel_1.kd",
+            "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16tofloat32_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16tofloat32_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>) [clone .kd]",
+            "void at::native::vectorized_elementwise_kernel<8, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul>) [clone .kd]"
+          ]
+        }
+      }
+    ],
+    "scope": "MXFP8 FlyDSL rows vs independent Torch gold and repeated HIP graph replay.\n\nSynthetic quantized expert weights, no model download or performance benchmark.\nBoth legacy FP32-to-MXFP8 and native BF16-to-MXFP8 boundaries are reported.\n",
+    "candidate_intermediate": "fp32_to_mxfp8",
+    "fixture": {
+      "experts": 128,
+      "hidden": 2560,
+      "intermediate": 1088,
+      "topk": 6
+    },
+    "tile_config": {
+      "stage1_tile_n": 128,
+      "fused_route_prepare": 1,
+      "stage1_b_nt": 2
+    },
+    "varied_weight_scales": true,
+    "timing_scope": "Native expert_rows only, including sorting/quantization and both GEMMs; synthetic quantized full shapes, warmed graph GPU time, not serving TPS",
+    "tolerances": {
+      "relative_rms": 0.01,
+      "relative_peak": 0.02,
+      "absolute": 1e-05
+    }
+  }
+}

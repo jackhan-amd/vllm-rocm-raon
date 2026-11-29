@@ -186,6 +186,13 @@ gfx950 compile-only checks do not establish GPU arithmetic correctness.
 
 For an opt-in small-M MXFP8 experiment, set
 `RAON_MXFP8_FLYDSL_TILE_CONFIG='{"block_m":16,"stage1_tile_n":128}'`.
+The optional `stage1_b_nt` field accepts 0 or 2 and forwards AITER's native
+weight-load cache modifier to stage1. For example, add `"stage1_b_nt":2` to
+the reviewed JSON to test streamed weight loads. Omission preserves the API
+default. This is an experimental setting, not a performance recommendation.
+The installed mixed-MXFP8 stage2 builder discards its `b_nt` argument, so the
+adapter deliberately exposes no stage2 cache-hint option. Do not treat API
+argument acceptance as evidence that the selected kernel consumes it.
 The adapter uses the same M quantum for sorting, activation-scale layouts and
 both native GEMMs; MXFP4 packing is unchanged. M32 remains the default.
 Use `--moe-varied-scales --moe-token-counts 1 8 17 32

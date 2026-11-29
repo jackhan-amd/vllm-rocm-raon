@@ -17,13 +17,19 @@ import torch
 
 @cache
 def tile_config():
-    """Explicit opt-in geometry overrides; checkpoint packing stays fixed."""
+    """Opt-in geometry/cache hints; checkpoint packing stays fixed.
+
+    stage1_b_nt selects AITER's native weight-load cache modifier (0 or 2).
+    Omission preserves the installed API default. The current mixed-MXFP8
+    stage2 builder discards b_nt, so no stage2 cache control is exposed.
+    """
     raw = os.environ.get("RAON_MXFP8_FLYDSL_TILE_CONFIG", "{}")
     config = json.loads(raw)
     allowed = {
         "block_m": (16, 32),
         "fused_route_prepare": (0, 1),
         "stage1_tile_n": (32, 64, 128, 256),
+        "stage1_b_nt": (0, 2),
         "stage1_k_wave": (1, 2, 4),
         "stage1_waves_per_eu": (1, 2, 3, 4),
         "stage2_tile_n": (64, 128, 256),
@@ -240,6 +246,7 @@ def expert_rows(x, weights, ids, w13, w2, beta, linear_beta, layer_idx=None):
         k_batch=1,
         k_wave=config.get("stage1_k_wave", 1),
         waves_per_eu=config.get("stage1_waves_per_eu", 3),
+        **({"b_nt": config["stage1_b_nt"]} if "stage1_b_nt" in config else {}),
     )
     # AITER materializes BF16 here; the legacy Triton chain quantizes directly
     # from FP32. This is a numerical boundary to validate, not bit-neutral glue.

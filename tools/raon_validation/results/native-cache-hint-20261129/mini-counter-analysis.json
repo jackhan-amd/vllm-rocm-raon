@@ -1,0 +1,1820 @@
+{
+  "scope": "Eight-target-execute-step hardware counter ROIs. SDK PMC serializes dispatches; do not use its wall/kernel durations as uninstrumented throughput or combine different process samples as simultaneous roofline.",
+  "units": {
+    "FetchSize": "KiB: retained installed SDK FETCH_SIZE expressions divide transaction bytes by 1024",
+    "WriteSize": "KiB: retained installed SDK WRITE_SIZE expressions divide transaction bytes by 1024",
+    "MfmaUtil": "SDK utilization metric, do not infer from nominal FLOPS",
+    "SQ_WAVES_sum": "wave count, NOT occupancy"
+  },
+  "profiles": [
+    {
+      "label": "mt-bench-on-c1",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_mfma/sdk/mini_9934_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981513217546055,
+      "roi_end_ns": 981514249263165,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 2939,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 2939,
+              "sum": 35.0440134012,
+              "mean": 0.011923788159646138,
+              "duration_weighted_mean": 0.028178302716941935
+            },
+            "SQ_WAVES_sum": {
+              "rows": 2939,
+              "sum": 3599838.0,
+              "mean": 1224.8513099693773,
+              "duration_weighted_mean": 3715.93138621743
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 2939,
+              "sum": 99127753.0,
+              "mean": 33728.39503232392,
+              "duration_weighted_mean": 95626.94124122201
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 400,
+              "sum": 95.558461699,
+              "mean": 0.23889615424750002,
+              "duration_weighted_mean": 0.23884805684296134
+            },
+            "SQ_WAVES_sum": {
+              "rows": 400,
+              "sum": 51200.0,
+              "mean": 128.0,
+              "duration_weighted_mean": 128.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 400,
+              "sum": 13457963.0,
+              "mean": 33644.9075,
+              "duration_weighted_mean": 33652.07763467751
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 400,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 400,
+              "sum": 64000.0,
+              "mean": 160.0,
+              "duration_weighted_mean": 160.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 400,
+              "sum": 12676415.0,
+              "mean": 31691.0375,
+              "duration_weighted_mean": 31697.054324753168
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 677,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 677,
+              "sum": 310432.0,
+              "mean": 458.54062038404726,
+              "duration_weighted_mean": 507.30905360944064
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 677,
+              "sum": 20956280.0,
+              "mean": 30954.623338257017,
+              "duration_weighted_mean": 30876.168788026942
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 1094,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 1094,
+              "sum": 932.4907894918,
+              "mean": 0.852368180522669,
+              "duration_weighted_mean": 1.9596553170523603
+            },
+            "SQ_WAVES_sum": {
+              "rows": 1094,
+              "sum": 1328976.0,
+              "mean": 1214.7861060329067,
+              "duration_weighted_mean": 4889.033316815658
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 1094,
+              "sum": 53909767.0,
+              "mean": 49277.66636197441,
+              "duration_weighted_mean": 145126.91418592833
+            }
+          }
+        },
+        {
+          "category": "rda_projection",
+          "dispatches": 144,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 144,
+              "sum": 2.8058867464,
+              "mean": 0.01948532462777778,
+              "duration_weighted_mean": 0.01948371896472068
+            },
+            "SQ_WAVES_sum": {
+              "rows": 144,
+              "sum": 2880.0,
+              "mean": 20.0,
+              "duration_weighted_mean": 20.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 144,
+              "sum": 4645355.0,
+              "mean": 32259.409722222223,
+              "duration_weighted_mean": 32262.711418495044
+            }
+          }
+        },
+        {
+          "category": "rda_sd_vsplit",
+          "dispatches": 288,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 288,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 288,
+              "sum": 368640.0,
+              "mean": 1280.0,
+              "duration_weighted_mean": 1280.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 288,
+              "sum": 10751368.0,
+              "mean": 37331.13888888889,
+              "duration_weighted_mean": 44143.91275876909
+            }
+          }
+        },
+        {
+          "category": "attention_projection_mhc",
+          "dispatches": 200,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 200,
+              "sum": 199.360583039,
+              "mean": 0.996802915195,
+              "duration_weighted_mean": 0.9954533115094019
+            },
+            "SQ_WAVES_sum": {
+              "rows": 200,
+              "sum": 128000.0,
+              "mean": 640.0,
+              "duration_weighted_mean": 640.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 200,
+              "sum": 8059870.0,
+              "mean": 40299.35,
+              "duration_weighted_mean": 40357.140645238134
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 206,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 206,
+              "sum": 11.02861358314,
+              "mean": 0.053536959141456314,
+              "duration_weighted_mean": 0.06613985152703084
+            },
+            "SQ_WAVES_sum": {
+              "rows": 206,
+              "sum": 11842.0,
+              "mean": 57.48543689320388,
+              "duration_weighted_mean": 67.47204363587534
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 206,
+              "sum": 9838529.0,
+              "mean": 47759.84951456311,
+              "duration_weighted_mean": 47863.10574964258
+            }
+          }
+        },
+        {
+          "category": "route",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 768.0,
+              "mean": 4.0,
+              "duration_weighted_mean": 4.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 6803097.0,
+              "mean": 35432.796875,
+              "duration_weighted_mean": 35814.45395276011
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 1004.3255,
+              "mean": 5.230861979166667,
+              "duration_weighted_mean": 5.22213367054785
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 737280.0,
+              "mean": 3840.0,
+              "duration_weighted_mean": 3840.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 19456503.0,
+              "mean": 101335.953125,
+              "duration_weighted_mean": 106502.08740063262
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 673.504755,
+              "mean": 3.507837265625,
+              "duration_weighted_mean": 3.5569215061003967
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 737280.0,
+              "mean": 3840.0,
+              "duration_weighted_mean": 3840.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 14379334.0,
+              "mean": 74892.36458333333,
+              "duration_weighted_mean": 76763.40857321887
+            }
+          }
+        },
+        {
+          "category": "moe_mhc_finish",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 30720.0,
+              "mean": 160.0,
+              "duration_weighted_mean": 160.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 6199361.0,
+              "mean": 32288.338541666668,
+              "duration_weighted_mean": 32323.572133476213
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 140,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 140,
+              "sum": 10472.0,
+              "mean": 74.8,
+              "duration_weighted_mean": 80.257521761991
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 140,
+              "sum": 3929654.0,
+              "mean": 28068.957142857143,
+              "duration_weighted_mean": 28214.52426943974
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "mt-bench-on-c8",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_mfma/sdk/mini_9934_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981539564805228,
+      "roi_end_ns": 981540831488263,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 4225,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 4225,
+              "sum": 200.139770489,
+              "mean": 0.047370359879053255,
+              "duration_weighted_mean": 0.10142859151281387
+            },
+            "SQ_WAVES_sum": {
+              "rows": 4225,
+              "sum": 6288300.0,
+              "mean": 1488.3550295857988,
+              "duration_weighted_mean": 3524.58749791665
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 4225,
+              "sum": 144661166.0,
+              "mean": 34239.32923076923,
+              "duration_weighted_mean": 86380.52465985606
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 400,
+              "sum": 90.917098684,
+              "mean": 0.22729274671,
+              "duration_weighted_mean": 0.22719606177846116
+            },
+            "SQ_WAVES_sum": {
+              "rows": 400,
+              "sum": 51200.0,
+              "mean": 128.0,
+              "duration_weighted_mean": 128.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 400,
+              "sum": 14139001.0,
+              "mean": 35347.5025,
+              "duration_weighted_mean": 35362.78180319169
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 400,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 400,
+              "sum": 512000.0,
+              "mean": 1280.0,
+              "duration_weighted_mean": 1280.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 400,
+              "sum": 12690278.0,
+              "mean": 31725.695,
+              "duration_weighted_mean": 31736.284186103647
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 677,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 677,
+              "sum": 959744.0,
+              "mean": 1417.6425406203841,
+              "duration_weighted_mean": 2023.567140839849
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 677,
+              "sum": 21740110.0,
+              "mean": 32112.42245199409,
+              "duration_weighted_mean": 32380.94126431371
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 1575,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 1575,
+              "sum": 3460.2329374244,
+              "mean": 2.1969732936027935,
+              "duration_weighted_mean": 5.677613071243393
+            },
+            "SQ_WAVES_sum": {
+              "rows": 1575,
+              "sum": 1075736.0,
+              "mean": 683.0069841269841,
+              "duration_weighted_mean": 1219.0283621787069
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 1575,
+              "sum": 85699023.0,
+              "mean": 54412.078095238096,
+              "duration_weighted_mean": 132797.04727195742
+            }
+          }
+        },
+        {
+          "category": "rda_projection",
+          "dispatches": 288,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 288,
+              "sum": 9.5425343829,
+              "mean": 0.033133799940625,
+              "duration_weighted_mean": 0.03311278810115666
+            },
+            "SQ_WAVES_sum": {
+              "rows": 288,
+              "sum": 5760.0,
+              "mean": 20.0,
+              "duration_weighted_mean": 20.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 288,
+              "sum": 10906083.0,
+              "mean": 37868.34375,
+              "duration_weighted_mean": 37892.31896777246
+            }
+          }
+        },
+        {
+          "category": "rda_sd_fused",
+          "dispatches": 144,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 144,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 144,
+              "sum": 184320.0,
+              "mean": 1280.0,
+              "duration_weighted_mean": 1280.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 144,
+              "sum": 18738912.0,
+              "mean": 130131.33333333333,
+              "duration_weighted_mean": 130143.25771814863
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 1239.897586,
+              "mean": 6.457799927083333,
+              "duration_weighted_mean": 6.445862931090131
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 2150400.0,
+              "mean": 11200.0,
+              "duration_weighted_mean": 11200.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 41059341.0,
+              "mean": 213850.734375,
+              "duration_weighted_mean": 221886.52470708653
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 990.26412,
+              "mean": 5.1576256250000005,
+              "duration_weighted_mean": 5.205482467876362
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 2150400.0,
+              "mean": 11200.0,
+              "duration_weighted_mean": 11200.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 25483223.0,
+              "mean": 132725.11979166666,
+              "duration_weighted_mean": 134846.53593201863
+            }
+          }
+        },
+        {
+          "category": "moe_mhc_finish",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 245760.0,
+              "mean": 1280.0,
+              "duration_weighted_mean": 1280.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 6466143.0,
+              "mean": 33677.828125,
+              "duration_weighted_mean": 33691.266455299716
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 140,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 140,
+              "sum": 83776.0,
+              "mean": 598.4,
+              "duration_weighted_mean": 654.6757945435254
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 140,
+              "sum": 3924856.0,
+              "mean": 28034.685714285715,
+              "duration_weighted_mean": 28216.97846070537
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 70,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 70,
+              "sum": 245.559631,
+              "mean": 3.5079947285714286,
+              "duration_weighted_mean": 3.9348288954434625
+            },
+            "SQ_WAVES_sum": {
+              "rows": 70,
+              "sum": 86240.0,
+              "mean": 1232.0,
+              "duration_weighted_mean": 1119.843028062234
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 70,
+              "sum": 3191426.0,
+              "mean": 45591.8,
+              "duration_weighted_mean": 47847.58691430355
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "mt-bench-on-c32",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_mfma/sdk/mini_9934_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981549310848483,
+      "roi_end_ns": 981550842732987,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 5710,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 5710,
+              "sum": 532.410031589,
+              "mean": 0.09324168679316988,
+              "duration_weighted_mean": 0.3103630147364825
+            },
+            "SQ_WAVES_sum": {
+              "rows": 5710,
+              "sum": 15130847.0,
+              "mean": 2649.885639229422,
+              "duration_weighted_mean": 7402.701044640482
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 5710,
+              "sum": 210090118.0,
+              "mean": 36793.36567425569,
+              "duration_weighted_mean": 112174.57826690524
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 400,
+              "sum": 358.668273945,
+              "mean": 0.8966706848625,
+              "duration_weighted_mean": 0.8963360516051648
+            },
+            "SQ_WAVES_sum": {
+              "rows": 400,
+              "sum": 204800.0,
+              "mean": 512.0,
+              "duration_weighted_mean": 512.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 400,
+              "sum": 14328499.0,
+              "mean": 35821.2475,
+              "duration_weighted_mean": 35835.11332209409
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 400,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 400,
+              "sum": 1984000.0,
+              "mean": 4960.0,
+              "duration_weighted_mean": 4960.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 400,
+              "sum": 13634789.0,
+              "mean": 34086.9725,
+              "duration_weighted_mean": 34098.47596066308
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 677,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 677,
+              "sum": 1525600.0,
+              "mean": 2253.4711964549483,
+              "duration_weighted_mean": 3162.2320680976277
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 677,
+              "sum": 22807635.0,
+              "mean": 33689.268833087146,
+              "duration_weighted_mean": 34768.88171253852
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 1684,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 1684,
+              "sum": 9362.068241355,
+              "mean": 5.559422946172803,
+              "duration_weighted_mean": 15.070660837532454
+            },
+            "SQ_WAVES_sum": {
+              "rows": 1684,
+              "sum": 1570262.0,
+              "mean": 932.4596199524941,
+              "duration_weighted_mean": 1277.1071940464753
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 1684,
+              "sum": 106191997.0,
+              "mean": 63059.380641330165,
+              "duration_weighted_mean": 148862.2249010005
+            }
+          }
+        },
+        {
+          "category": "rda_sd_fused",
+          "dispatches": 144,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 144,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 144,
+              "sum": 714240.0,
+              "mean": 4960.0,
+              "duration_weighted_mean": 4960.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 144,
+              "sum": 52096825.0,
+              "mean": 361783.50694444444,
+              "duration_weighted_mean": 362464.30183673574
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 1363.789588,
+              "mean": 7.103070770833334,
+              "duration_weighted_mean": 7.092388249061366
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 2688000.0,
+              "mean": 14000.0,
+              "duration_weighted_mean": 14000.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 67099292.0,
+              "mean": 349475.4791666667,
+              "duration_weighted_mean": 350671.9572255782
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 192,
+              "sum": 1257.253565,
+              "mean": 6.548195651041667,
+              "duration_weighted_mean": 6.545263125417823
+            },
+            "SQ_WAVES_sum": {
+              "rows": 192,
+              "sum": 2688000.0,
+              "mean": 14000.0,
+              "duration_weighted_mean": 14000.0
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 192,
+              "sum": 36357340.0,
+              "mean": 189361.14583333334,
+              "duration_weighted_mean": 189698.97278860866
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 140,
+              "sum": 0.0,
+              "mean": 0.0,
+              "duration_weighted_mean": 0.0
+            },
+            "SQ_WAVES_sum": {
+              "rows": 140,
+              "sum": 324632.0,
+              "mean": 2318.8,
+              "duration_weighted_mean": 2723.6373913026123
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 140,
+              "sum": 4062225.0,
+              "mean": 29015.89285714286,
+              "duration_weighted_mean": 29593.81227709177
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 175,
+          "metrics": {
+            "MfmaUtil": {
+              "rows": 175,
+              "sum": 1771.443209,
+              "mean": 10.122532622857143,
+              "duration_weighted_mean": 14.914974865325709
+            },
+            "SQ_WAVES_sum": {
+              "rows": 175,
+              "sum": 206080.0,
+              "mean": 1177.6,
+              "duration_weighted_mean": 1531.8826940062888
+            },
+            "RAON_ACTIVE_CYCLES_MAX": {
+              "rows": 175,
+              "sum": 9984474.0,
+              "mean": 57054.137142857144,
+              "duration_weighted_mean": 67406.43219792961
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "mt-bench-on-c1",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_write/sdk/mini_9927_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981513189423925,
+      "roi_end_ns": 981514243357145,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 2939,
+          "metrics": {
+            "WriteSize": {
+              "rows": 2939,
+              "sum": 2931044.46875,
+              "mean": 997.293116281048,
+              "duration_weighted_mean": 4326.885742841592
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "WriteSize": {
+              "rows": 400,
+              "sum": 6600.0,
+              "mean": 16.5,
+              "duration_weighted_mean": 16.5
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "WriteSize": {
+              "rows": 400,
+              "sum": 16300.0,
+              "mean": 40.75,
+              "duration_weighted_mean": 40.75
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "WriteSize": {
+              "rows": 677,
+              "sum": 43785.0,
+              "mean": 64.67503692762186,
+              "duration_weighted_mean": 66.53737599095606
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 1094,
+          "metrics": {
+            "WriteSize": {
+              "rows": 1094,
+              "sum": 155892.1875,
+              "mean": 142.49742915904935,
+              "duration_weighted_mean": 924.0726202735038
+            }
+          }
+        },
+        {
+          "category": "rda_projection",
+          "dispatches": 144,
+          "metrics": {
+            "WriteSize": {
+              "rows": 144,
+              "sum": 180.0,
+              "mean": 1.25,
+              "duration_weighted_mean": 1.25
+            }
+          }
+        },
+        {
+          "category": "rda_sd_vsplit",
+          "dispatches": 288,
+          "metrics": {
+            "WriteSize": {
+              "rows": 288,
+              "sum": 2972160.0,
+              "mean": 10320.0,
+              "duration_weighted_mean": 16935.476255251288
+            }
+          }
+        },
+        {
+          "category": "attention_projection_mhc",
+          "dispatches": 200,
+          "metrics": {
+            "WriteSize": {
+              "rows": 200,
+              "sum": 32000.0,
+              "mean": 160.0,
+              "duration_weighted_mean": 160.0
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 206,
+          "metrics": {
+            "WriteSize": {
+              "rows": 206,
+              "sum": 1492.5,
+              "mean": 7.245145631067961,
+              "duration_weighted_mean": 8.55479912887509
+            }
+          }
+        },
+        {
+          "category": "route",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 6348.0,
+              "mean": 33.0625,
+              "duration_weighted_mean": 33.0625
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 17862.5,
+              "mean": 93.03385416666667,
+              "duration_weighted_mean": 94.44812614326749
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 46080.0,
+              "mean": 240.0,
+              "duration_weighted_mean": 240.0
+            }
+          }
+        },
+        {
+          "category": "moe_mhc_finish",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 30720.0,
+              "mean": 160.0,
+              "duration_weighted_mean": 160.0
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "WriteSize": {
+              "rows": 140,
+              "sum": 3332.0,
+              "mean": 23.8,
+              "duration_weighted_mean": 24.98811572571057
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "mt-bench-on-c8",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_write/sdk/mini_9927_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981539536581508,
+      "roi_end_ns": 981540860464818,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 4225,
+          "metrics": {
+            "WriteSize": {
+              "rows": 4225,
+              "sum": 6322404.8125,
+              "mean": 1496.427174556213,
+              "duration_weighted_mean": 9322.087039961887
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "WriteSize": {
+              "rows": 400,
+              "sum": 52800.0,
+              "mean": 132.0,
+              "duration_weighted_mean": 132.0
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "WriteSize": {
+              "rows": 400,
+              "sum": 130400.0,
+              "mean": 326.0,
+              "duration_weighted_mean": 326.0
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "WriteSize": {
+              "rows": 677,
+              "sum": 384872.5,
+              "mean": 568.4970457902511,
+              "duration_weighted_mean": 675.3062146711148
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 1575,
+          "metrics": {
+            "WriteSize": {
+              "rows": 1575,
+              "sum": 2191552.0,
+              "mean": 1391.4615873015873,
+              "duration_weighted_mean": 5853.144624703189
+            }
+          }
+        },
+        {
+          "category": "rda_projection",
+          "dispatches": 288,
+          "metrics": {
+            "WriteSize": {
+              "rows": 288,
+              "sum": 1440.0,
+              "mean": 5.0,
+              "duration_weighted_mean": 5.0
+            }
+          }
+        },
+        {
+          "category": "rda_sd_fused",
+          "dispatches": 144,
+          "metrics": {
+            "WriteSize": {
+              "rows": 144,
+              "sum": 24046214.75,
+              "mean": 166987.60243055556,
+              "duration_weighted_mean": 166987.59289203954
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 112143.0625,
+              "mean": 584.0784505208334,
+              "duration_weighted_mean": 586.3758035722029
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 368640.0,
+              "mean": 1920.0,
+              "duration_weighted_mean": 1920.0
+            }
+          }
+        },
+        {
+          "category": "moe_mhc_finish",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 245760.0,
+              "mean": 1280.0,
+              "duration_weighted_mean": 1280.0
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "WriteSize": {
+              "rows": 140,
+              "sum": 26656.0,
+              "mean": 190.4,
+              "duration_weighted_mean": 202.34811527913186
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 70,
+          "metrics": {
+            "WriteSize": {
+              "rows": 70,
+              "sum": 168528.28125,
+              "mean": 2407.546875,
+              "duration_weighted_mean": 2551.919990430302
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "mt-bench-on-c32",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_write/sdk/mini_9927_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981548522661196,
+      "roi_end_ns": 981550074169382,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 5702,
+          "metrics": {
+            "WriteSize": {
+              "rows": 5702,
+              "sum": 15175969.125,
+              "mean": 2661.5168581199578,
+              "duration_weighted_mean": 25304.428759240775
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "WriteSize": {
+              "rows": 400,
+              "sum": 204600.0,
+              "mean": 511.5,
+              "duration_weighted_mean": 511.5
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "WriteSize": {
+              "rows": 400,
+              "sum": 505300.0,
+              "mean": 1263.25,
+              "duration_weighted_mean": 1263.25
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "WriteSize": {
+              "rows": 677,
+              "sum": 1473161.0,
+              "mean": 2176.01329394387,
+              "duration_weighted_mean": 2724.6513415808085
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 1684,
+          "metrics": {
+            "WriteSize": {
+              "rows": 1684,
+              "sum": 9798160.40625,
+              "mean": 5818.385039340855,
+              "duration_weighted_mean": 22075.487198376926
+            }
+          }
+        },
+        {
+          "category": "rda_sd_fused",
+          "dispatches": 144,
+          "metrics": {
+            "WriteSize": {
+              "rows": 144,
+              "sum": 93252139.5,
+              "mean": 647584.3020833334,
+              "duration_weighted_mean": 647584.5679668655
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 402652.4375,
+              "mean": 2097.1481119791665,
+              "duration_weighted_mean": 2097.441957826708
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "WriteSize": {
+              "rows": 192,
+              "sum": 1428480.0,
+              "mean": 7440.0,
+              "duration_weighted_mean": 7440.0
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "WriteSize": {
+              "rows": 140,
+              "sum": 103292.0,
+              "mean": 737.8,
+              "duration_weighted_mean": 823.726388288406
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 175,
+          "metrics": {
+            "WriteSize": {
+              "rows": 175,
+              "sum": 560516.25,
+              "mean": 3202.95,
+              "duration_weighted_mean": 5006.8882403643065
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "mt-bench-on-c1",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_read/sdk/mini_9941_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981513200794532,
+      "roi_end_ns": 981514261455537,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 2939,
+          "metrics": {
+            "FetchSize": {
+              "rows": 2939,
+              "sum": 1563596.25,
+              "mean": 532.01641714869,
+              "duration_weighted_mean": 1765.5414988324455
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "FetchSize": {
+              "rows": 400,
+              "sum": 531815.875,
+              "mean": 1329.5396875,
+              "duration_weighted_mean": 1329.5396752838806
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "FetchSize": {
+              "rows": 400,
+              "sum": 87214.0,
+              "mean": 218.035,
+              "duration_weighted_mean": 218.0348554513636
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "FetchSize": {
+              "rows": 677,
+              "sum": 80358.0,
+              "mean": 118.69719350073855,
+              "duration_weighted_mean": 120.45193461238361
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 1094,
+          "metrics": {
+            "FetchSize": {
+              "rows": 1094,
+              "sum": 47870388.75,
+              "mean": 43757.21092321755,
+              "duration_weighted_mean": 325063.78187485243
+            }
+          }
+        },
+        {
+          "category": "rda_projection",
+          "dispatches": 144,
+          "metrics": {
+            "FetchSize": {
+              "rows": 144,
+              "sum": 61523.0,
+              "mean": 427.24305555555554,
+              "duration_weighted_mean": 427.24273485374357
+            }
+          }
+        },
+        {
+          "category": "rda_sd_vsplit",
+          "dispatches": 288,
+          "metrics": {
+            "FetchSize": {
+              "rows": 288,
+              "sum": 495657.0,
+              "mean": 1721.03125,
+              "duration_weighted_mean": 2686.481595390057
+            }
+          }
+        },
+        {
+          "category": "attention_projection_mhc",
+          "dispatches": 200,
+          "metrics": {
+            "FetchSize": {
+              "rows": 200,
+              "sum": 5288309.0,
+              "mean": 26441.545,
+              "duration_weighted_mean": 26441.545647629682
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 206,
+          "metrics": {
+            "FetchSize": {
+              "rows": 206,
+              "sum": 433226.5,
+              "mean": 2103.0412621359224,
+              "duration_weighted_mean": 2595.5657446744235
+            }
+          }
+        },
+        {
+          "category": "route",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 509.875,
+              "mean": 2.6555989583333335,
+              "duration_weighted_mean": 2.6575612519781586
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 33667349.0625,
+              "mean": 175350.7763671875,
+              "duration_weighted_mean": 182885.97121106667
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 16907586.0625,
+              "mean": 88060.34407552083,
+              "duration_weighted_mean": 91377.29994610323
+            }
+          }
+        },
+        {
+          "category": "moe_mhc_finish",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 90465.0,
+              "mean": 471.171875,
+              "duration_weighted_mean": 471.1721346958249
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "FetchSize": {
+              "rows": 140,
+              "sum": 7862.125,
+              "mean": 56.15803571428572,
+              "duration_weighted_mean": 58.290226197470545
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "mt-bench-on-c8",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_read/sdk/mini_9941_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981539524936019,
+      "roi_end_ns": 981540827214654,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 4225,
+          "metrics": {
+            "FetchSize": {
+              "rows": 4225,
+              "sum": 7972621.5,
+              "mean": 1887.0110059171598,
+              "duration_weighted_mean": 14864.049697430994
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "FetchSize": {
+              "rows": 400,
+              "sum": 1427815.0,
+              "mean": 3569.5375,
+              "duration_weighted_mean": 3569.53705144248
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "FetchSize": {
+              "rows": 400,
+              "sum": 591217.0,
+              "mean": 1478.0425,
+              "duration_weighted_mean": 1478.043391768029
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "FetchSize": {
+              "rows": 677,
+              "sum": 467103.5,
+              "mean": 689.9608567208272,
+              "duration_weighted_mean": 835.1446415596366
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 1575,
+          "metrics": {
+            "FetchSize": {
+              "rows": 1575,
+              "sum": 54774435.9375,
+              "mean": 34777.419642857145,
+              "duration_weighted_mean": 242497.4409703496
+            }
+          }
+        },
+        {
+          "category": "rda_projection",
+          "dispatches": 288,
+          "metrics": {
+            "FetchSize": {
+              "rows": 288,
+              "sum": 304029.0,
+              "mean": 1055.65625,
+              "duration_weighted_mean": 1055.6573572398577
+            }
+          }
+        },
+        {
+          "category": "rda_sd_fused",
+          "dispatches": 144,
+          "metrics": {
+            "FetchSize": {
+              "rows": 144,
+              "sum": 3725720.0,
+              "mean": 25873.055555555555,
+              "duration_weighted_mean": 25873.055350479768
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 90470340.8125,
+              "mean": 471199.6917317708,
+              "duration_weighted_mean": 486735.3539845588
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 45556926.625,
+              "mean": 237275.65950520834,
+              "duration_weighted_mean": 243453.8438635559
+            }
+          }
+        },
+        {
+          "category": "moe_mhc_finish",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 684785.0,
+              "mean": 3566.5885416666665,
+              "duration_weighted_mean": 3566.590092427639
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "FetchSize": {
+              "rows": 140,
+              "sum": 31185.0,
+              "mean": 222.75,
+              "duration_weighted_mean": 238.0693448426494
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 70,
+          "metrics": {
+            "FetchSize": {
+              "rows": 70,
+              "sum": 2262520.4375,
+              "mean": 32321.720535714285,
+              "duration_weighted_mean": 37286.01721344229
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "mt-bench-on-c32",
+      "counter_file": "/mnt/hammerspace/jackhan/raon-sdk-counter-20261129/mini-model-results/mini_read/sdk/mini_9941_counter_collection.csv",
+      "sdk_results_json_exists": true,
+      "roi_start_ns": 981548490280447,
+      "roi_end_ns": 981550053971006,
+      "categories": [
+        {
+          "category": "other",
+          "dispatches": 5706,
+          "metrics": {
+            "FetchSize": {
+              "rows": 5706,
+              "sum": 25933822.75,
+              "mean": 4545.00924465475,
+              "duration_weighted_mean": 58073.847643534864
+            }
+          }
+        },
+        {
+          "category": "mhc_pre",
+          "dispatches": 400,
+          "metrics": {
+            "FetchSize": {
+              "rows": 400,
+              "sum": 5491816.5,
+              "mean": 13729.54125,
+              "duration_weighted_mean": 13731.127950142747
+            }
+          }
+        },
+        {
+          "category": "mhc_head",
+          "dispatches": 400,
+          "metrics": {
+            "FetchSize": {
+              "rows": 400,
+              "sum": 2229220.5,
+              "mean": 5573.05125,
+              "duration_weighted_mean": 5572.992128512486
+            }
+          }
+        },
+        {
+          "category": "quant",
+          "dispatches": 677,
+          "metrics": {
+            "FetchSize": {
+              "rows": 677,
+              "sum": 1747297.125,
+              "mean": 2580.9411004431313,
+              "duration_weighted_mean": 3409.4638339375447
+            }
+          }
+        },
+        {
+          "category": "dense_rocblas",
+          "dispatches": 1684,
+          "metrics": {
+            "FetchSize": {
+              "rows": 1684,
+              "sum": 62863658.875,
+              "mean": 37329.96370249406,
+              "duration_weighted_mean": 217020.67395023294
+            }
+          }
+        },
+        {
+          "category": "rda_sd_fused",
+          "dispatches": 144,
+          "metrics": {
+            "FetchSize": {
+              "rows": 144,
+              "sum": 14181289.0,
+              "mean": 98481.17361111111,
+              "duration_weighted_mean": 98492.75378802963
+            }
+          }
+        },
+        {
+          "category": "moe_gate_up",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 160360227.6875,
+              "mean": 835209.5192057291,
+              "duration_weighted_mean": 836842.1639012273
+            }
+          }
+        },
+        {
+          "category": "moe_down",
+          "dispatches": 192,
+          "metrics": {
+            "FetchSize": {
+              "rows": 192,
+              "sum": 80771112.5,
+              "mean": 420682.8776041667,
+              "duration_weighted_mean": 421425.97539588134
+            }
+          }
+        },
+        {
+          "category": "norm",
+          "dispatches": 140,
+          "metrics": {
+            "FetchSize": {
+              "rows": 140,
+              "sum": 107254.0,
+              "mean": 766.1,
+              "duration_weighted_mean": 858.6650879401342
+            }
+          }
+        },
+        {
+          "category": "dense_flydsl_bf16",
+          "dispatches": 175,
+          "metrics": {
+            "FetchSize": {
+              "rows": 175,
+              "sum": 7708995.75,
+              "mean": 44051.404285714285,
+              "duration_weighted_mean": 62041.26004302584
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

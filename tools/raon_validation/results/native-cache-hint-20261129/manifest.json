@@ -1,0 +1,23 @@
+{
+  "status": "EXPERIMENTAL_OPT_IN_VALIDATED",
+  "source_sha256": "e8fad398c71acdb43968a9a35c2cfcda6ea17827965094f55a0239c61232a243",
+  "defaults_changed": false,
+  "option": "RAON_MXFP8_FLYDSL_TILE_CONFIG stage1_b_nt=0 or 2",
+  "stage2_option_exposed": false,
+  "gold": "Independent Torch, native output bitwise, changed-input graph replay, native kernel witnesses",
+  "performance": "Single measurements, stochastic lengths and AL; no repeat confidence interval. Not promoted to default.",
+  "quality": "No new candidate full-model MMLU-Pro evaluation",
+  "provenance": "Performance profile moe_nt requested stages1+2; installed stage2 discards b_nt, actual changed weight-load policy is stage1 only.",
+  "image": "docker.io/hanjack/vllm-rocm@sha256:acb0ae5d9c477c237b726e3949e8b74aa6465a94afb28d62af9bb05cd32d56a8",
+  "files": {
+    "cache-comparison-final.json": "269e95c1b81cf68a91f7eec744adc76d5994cf29317cfbe2b36216fdf1de9532",
+    "event-stage-analysis.json": "d3f4f22c2be4334563317f4ed9aafc05ef92a14097c3c1b7c97121c722ba6c96",
+    "hf-revision-audit.json": "1459d9c0e650ec836cfd7a657a318b59db96ba93f21ac532379ac3281aa549db",
+    "integrated-nt-validation.json": "d063475f9b211deb82ef9c2fd77e9d260d645e8838a8d39f0dc4508db27bba33",
+    "mini-counter-analysis.json": "547b2e8167cd6f11026de50bc0ce4a57050686d6c6625cee3de6e0d745c2e9a2",
+    "nt-comparison-final.json": "d026802ade5ee4a51e759f938a30fb408fdc9bc88d777ba05e53cbdfbf2286f1",
+    "session-report.md": "1b5a338cdf5c0cb2e8d211f543ede2781e0d231da24c02b8125116510d9c51d1",
+    "stage-cache-comparison-final.json": "101fcb9b0650186e442d7f3867115049f123b7f151f5b20699ff18b117a9076f",
+    "whole-batch-analysis.json": "0727b3a315d12ba0d5b8330180f1b7cef5cbbd637af7917d10225557633e3869"
+  }
+}
