@@ -1060,7 +1060,57 @@ class LongcatFlashNgramForCausalLMConfig(VerifyAndUpdateConfig):
             compilation_config.cudagraph_mode = CUDAGraphMode.FULL
 
 
+class Raon1MiniForCausalLMConfig(VerifyAndUpdateConfig):
+    @staticmethod
+    def verify_and_update_model_config(model_config):
+        from vllm.platforms import current_platform
+
+        if not current_platform.is_rocm():
+            raise RuntimeError("This Raon profile is ROCm-only")
+        hf = model_config.hf_config
+        quant = getattr(hf, "quantization_config", None)
+        if quant is not None:
+            if quant.get("quant_method") == "quark":
+                import os
+
+                legacy = (
+                    "RAON_MXFP8_COMPACT_LOAD",
+                    "RAON_MOE_TRAINER_REALIZED",
+                    "RAON_MOE_EXPERT_MXFP8_REALIZED",
+                    "RAON_MOE_MXFP8_W8A8_TRITON",
+                )
+                if any(os.environ.get(k, "0") != "0" for k in legacy):
+                    raise ValueError(
+                        "Quark MXFP4 requires disabling Raon MXFP8 overrides; "
+                        "source docker/raon/runtime-mxfp4-env.sh"
+                    )
+                weight = quant.get("global_quant_config", {}).get("weight", {})
+                if weight.get("dtype") != "fp4" or weight.get("group_size") != 32:
+                    raise ValueError("Raon Quark route requires MXFP4 group size 32")
+                # Preserve Quark metadata for native quant-method selection.
+                return
+            if quant.get("quant_method") != "mxfp8" or quant.get(
+                "weight_block_size"
+            ) != [1, 32]:
+                raise ValueError("Preserve the released expert-only MXFP8 format")
+            hf.raon_expert_quantization = dict(quant)
+            del hf.quantization_config
+            model_config.model_arch_config.quantization_config = None
+
+    @staticmethod
+    def verify_and_update_config(vllm_config):
+        from vllm.models.raon1_mini.mxfp8_loader import validate_compact_loading
+
+        validate_compact_loading()
+        quant = getattr(vllm_config.model_config.hf_config, "quantization_config", {})
+        if not quant or quant.get("quant_method") != "quark":
+            vllm_config.kernel_config.moe_backend = "triton"
+        if vllm_config.speculative_config is not None:
+            vllm_config.speculative_config.draft_sample_method = "probabilistic"
+
+
 MODELS_CONFIG_MAP: dict[str, type[VerifyAndUpdateConfig]] = {
+    "Raon1MiniForCausalLM": Raon1MiniForCausalLMConfig,
     "ColBERTJinaRobertaModel": JinaRobertaModelConfig,
     "ColQwen3_5": ColQwen3_5Config,
     "DeepseekV4ForCausalLM": DeepseekV4ForCausalLMConfig,
